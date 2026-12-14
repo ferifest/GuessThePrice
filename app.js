@@ -189,7 +189,11 @@
     renderPhotoThumbs();
   }
   function setupCompare(current) {
-    var candidate = chooseRandom(state.used);
+    var currency = current.currency || 'RUB';
+    var comparable = getFilteredListings().filter(function (item) {
+      return item.id !== current.id && (item.currency || 'RUB') === currency;
+    });
+    var candidate = comparable.length ? comparable[Math.floor(Math.random() * comparable.length)] : chooseRandom(state.used);
     if (!candidate) { candidate = state.listings.filter(function (x) { return x.id !== current.id; })[0]; }
     state.compare = candidate;
     $('compareTarget').innerHTML = '<img src="' + escapeHtml(candidate.images[0]) + '" alt=""><span><b>' + escapeHtml(candidate.title) + '</b><small>' + escapeHtml(candidate.city + ' · ' + formatCompact(candidate.area)) + ' м² · ' + escapeHtml(formatMoney(candidate.price, candidate.currency)) + '</small></span>';
