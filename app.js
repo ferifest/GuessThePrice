@@ -5,7 +5,7 @@
   var state = {
     listings: [], demoListings: [], mode: 'guess', kind: 'all', region: 'all',
     round: 0, totalRounds: 5, score: 0, roundScores: [], used: [], current: null,
-    compare: null, photo: 0, comparePhotos: { left: 0, right: 0 }, revealed: false, best: Number(localStorage.getItem('gtp-best') || 0),
+    compare: null, photo: 0, comparePhotos: { left: 0, right: 0 }, compareResult: null, revealed: false, best: Number(localStorage.getItem('gtp-best') || 0),
     player: localStorage.getItem('gtp-player') || 'Игрок', timer: 60, timerId: null,
     remaining: 60, twitchEnabled: false, socket: null, chatConnected: false,
     chatToken: '', chatChannel: 'ferifest', spectatorAnswers: new Map(),
@@ -97,14 +97,23 @@
     $('bestScore').textContent = state.best;
     $('demoNote').textContent = count + ' объявлений в базе · ' + photoCount + ' с фотографиями в галерее · Батуми: ' + batumiCount + '. Актуальность цены проверяй на странице источника.';
   }
+  function getPlayableListings() {
+    var all = getFilteredListings();
+    if (state.mode !== 'compare') return all;
+    return all.filter(function (item) {
+      return all.some(function (other) {
+        return other.id !== item.id && (other.currency || 'RUB') === (item.currency || 'RUB');
+      });
+    });
+  }
   function chooseRandom(exclude) {
-    var filtered = getFilteredListings().filter(function (item) { return exclude.indexOf(item.id) === -1; });
+    var filtered = getPlayableListings().filter(function (item) { return exclude.indexOf(item.id) === -1; });
     if (!filtered.length) return null;
     return filtered[Math.floor(Math.random() * filtered.length)];
   }
   function startGame() {
-    var pool = getFilteredListings();
-    if (pool.length < 2) { toast('В этой подборке недостаточно объявлений. Выбери другие фильтры.'); return; }
+    var pool = getPlayableListings();
+    if (pool.length < 2) { toast('В этой подборке недостаточно объявлений в одной валюте для сравнения. Выбери другие фильтры.'); return; }
     state.round = 0; state.score = 0; state.roundScores = []; state.used = []; state.spectatorScores = new Map();
     state.totalRounds = state.mode === 'compare' ? 15 : 5;
     state.twitchEnabled = $('twitchMode').checked;
@@ -221,6 +230,7 @@
     }
     state.compare = candidate;
     state.comparePhotos = { left: 0, right: 0 };
+    state.compareResult = null;
   }
 
   function comparePropertyCard(item, side, revealRight) {
@@ -263,6 +273,8 @@
   function renderCompareArena(revealRight) {
     if (!state.compare || !state.current) return;
     $('compareCards').innerHTML = comparePropertyCard(state.compare, 'left', false) + comparePropertyCard(state.current, 'right', !!revealRight);
+    var rightCard = $('compareCards').querySelector('[data-side-card="right"]');
+    if (rightCard && state.compareResult) rightCard.classList.add('result-' + state.compareResult);
     $('compareArenaScore').textContent = state.score.toLocaleString('ru-RU');
     $('compareArena').dataset.revealed = revealRight ? 'true' : 'false';
   }
@@ -302,7 +314,8 @@
     state.roundScores.push({ points: points, error: correct ? 0 : 100, guess: null, price: Number(state.current.price) });
     $('compareHigherButton').disabled = true;
     $('compareLowerButton').disabled = true;
-    $('compareDecision').dataset.result = correct ? 'correct' : 'wrong';
+    state.compareResult = correct ? 'correct' : 'wrong';
+    $('compareDecision').dataset.result = state.compareResult;
     $('compareFeedback').classList.remove('hidden');
     $('compareFeedback').innerHTML = '<span class="compare-result-mark">' + (correct ? '✓' : '×') + '</span><div><b>' + (correct ? 'Верно!' : 'Не угадал') + '</b><p>Правая квартира ' + (actualHigher ? 'дороже' : 'дешевле') + '. ' + escapeHtml(formatMoney(state.current.price, state.current.currency)) + ' против ' + escapeHtml(formatMoney(state.compare.price, state.compare.currency)) + '.</p><small>' + (correct ? '+1 000 очков' : '0 очков') + '</small></div>';
     $('compareNextRound').classList.remove('hidden');
@@ -324,6 +337,7 @@
         if (!state.revealed) {
           if (state.mode === 'compare') {
             state.revealed = true;
+            state.compareResult = null;
             $('compareDecision').dataset.result = 'timeout';
             $('compareFeedback').classList.remove('hidden');
             $('compareFeedback').innerHTML = '<span class="compare-result-mark">⌛</span><div><b>Время вышло</b><p>Правая квартира стоит ' + escapeHtml(formatMoney(state.current.price, state.current.currency)) + '.</p></div>';
