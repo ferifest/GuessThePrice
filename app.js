@@ -222,11 +222,19 @@
       if (state.remaining <= 0) {
         clearInterval(state.timerId); state.chatAccepting = false;
         $('timerValue').textContent = '0';
-        if (state.mode === 'guess') {
-          revealSpectatorResults();
-        } else {
-          revealSpectatorResults();
+        if (!state.revealed) {
+          state.revealed = true;
+          $('guessCard').classList.add('hidden');
+          $('compareCard').classList.add('hidden');
+          $('realPrice').textContent = formatMoney(state.current.price);
+          $('yourAnswer').textContent = 'Ответы зрителей';
+          $('errorPercent').textContent = 'Время вышло';
+          $('roundPoints').textContent = '—';
+          $('revealStatus').textContent = 'ВРЕМЯ ВЫШЛО';
+          $('resultMark').textContent = '✦';
+          $('revealCard').classList.remove('hidden');
         }
+        revealSpectatorResults();
       }
     }, 1000);
   }
