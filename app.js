@@ -456,7 +456,6 @@
     if (!item.id) item.id = 'import-' + Date.now() + '-' + index;
     item.price = price; item.area = area;
     item.kind = item.kind === 'house' ? 'house' : 'apartment';
-    delete item.isDemo;
     return '';
   }
   function importCatalog(file) {
