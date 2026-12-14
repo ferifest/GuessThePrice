@@ -5,7 +5,7 @@
   var state = {
     listings: [], demoListings: [], mode: 'guess', kind: 'all', region: 'all',
     round: 0, totalRounds: 5, score: 0, roundScores: [], used: [], current: null,
-    compare: null, photo: 0, revealed: false, best: Number(localStorage.getItem('gtp-best') || 0),
+    compare: null, photo: 0, comparePhotos: { left: 0, right: 0 }, revealed: false, best: Number(localStorage.getItem('gtp-best') || 0),
     player: localStorage.getItem('gtp-player') || 'Игрок', timer: 60, timerId: null,
     remaining: 60, twitchEnabled: false, socket: null, chatConnected: false,
     chatToken: '', chatChannel: 'ferifest', spectatorAnswers: new Map(),
@@ -88,14 +88,14 @@
   function updateCatalogStats() {
     var count = state.listings.length;
     var filteredCount = getFilteredListings().length;
-    var demoCount = state.listings.filter(function(item) { return item.isDemo; }).length;
+    var photoCount = state.listings.filter(function(item) { return Array.isArray(item.images) && item.images.length > 0; }).length;
     var batumiCount = state.listings.filter(function(item) { return String(item.city || '').toLowerCase() === 'батуми'; }).length;
     $('catalogCount').textContent = filteredCount + ' объектов';
     $('statListings').textContent = filteredCount;
     $('footerCatalog').textContent = 'В ПОДБОРКЕ · ' + filteredCount;
     $('filterCount').textContent = filteredCount + ' объявлений по выбранным фильтрам';
     $('bestScore').textContent = state.best;
-    $('demoNote').textContent = count + ' карточек в базе · ' + demoCount + ' демонстрационных · ' + (count - demoCount) + ' со ссылками на источники · Батуми: ' + batumiCount + '. Актуальность цены проверяй на странице объявления.';
+    $('demoNote').textContent = count + ' объявлений в базе · ' + photoCount + ' с фотографиями в галерее · Батуми: ' + batumiCount + '. Актуальность цены проверяй на странице источника.';
   }
   function chooseRandom(exclude) {
     var filtered = getFilteredListings().filter(function (item) { return exclude.indexOf(item.id) === -1; });
@@ -106,6 +106,7 @@
     var pool = getFilteredListings();
     if (pool.length < 2) { toast('В этой подборке недостаточно объявлений. Выбери другие фильтры.'); return; }
     state.round = 0; state.score = 0; state.roundScores = []; state.used = []; state.spectatorScores = new Map();
+    state.totalRounds = state.mode === 'compare' ? 15 : 5;
     state.twitchEnabled = $('twitchMode').checked;
     if (state.twitchEnabled) {
       $('spectatorPanel').classList.remove('hidden');
@@ -128,12 +129,22 @@
     $('progressBar').style.width = (state.round / state.totalRounds * 100) + '%';
     $('scoreValue').textContent = String(state.score).padStart(4, '0');
     $('guessCard').classList.toggle('hidden', state.mode !== 'guess');
-    $('compareCard').classList.toggle('hidden', state.mode !== 'compare');
+    $('compareCard').classList.add('hidden');
     $('revealCard').classList.add('hidden');
+    $('gameLayout').classList.toggle('hidden', state.mode === 'compare');
+    $('compareArena').classList.toggle('hidden', state.mode !== 'compare');
+    $('compareFeedback').classList.add('hidden');
+    $('compareNextRound').classList.add('hidden');
+    $('compareHigherButton').disabled = false;
+    $('compareLowerButton').disabled = false;
+    $('compareDecision').dataset.result = '';
     $('guessInput').value = '';
     $('guessInput').disabled = false;
     renderListing(item);
-    if (state.mode === 'compare') setupCompare(item);
+    if (state.mode === 'compare') {
+      setupCompare(item);
+      renderCompareArena();
+    }
     if (state.twitchEnabled) {
       $('spectatorResults').classList.add('hidden');
       $('spectatorNames').textContent = 'Ожидаем ответы в чате…';
@@ -145,10 +156,14 @@
   }
   function renderListing(item) {
     var pictures = item.images || [];
+    $('listingPhoto').classList.toggle('hidden', !pictures.length);
+    $('listingNoPhoto').classList.toggle('hidden', pictures.length > 0);
     $('listingPhoto').src = pictures[0] || '';
     $('listingPhoto').alt = item.title || 'Объект недвижимости';
-    $('photoIndex').textContent = '01 / ' + String(pictures.length).padStart(2, '0');
-    $('photoLabel').textContent = item.isDemo ? 'ТЕСТОВЫЙ ОБЪЕКТ · ДЕМО' : (item.imageNote || 'ОБЪЯВЛЕНИЕ · ' + String(item.source || 'ИСТОЧНИК').toUpperCase());
+    $('photoIndex').textContent = pictures.length ? '01 / ' + String(pictures.length).padStart(2, '0') : 'ФОТО В ИСТОЧНИКЕ';
+    $('photoPrev').classList.toggle('hidden', pictures.length < 2);
+    $('photoNext').classList.toggle('hidden', pictures.length < 2);
+    $('photoLabel').textContent = item.imageNote || 'ОБЪЯВЛЕНИЕ · ' + String(item.source || 'ИСТОЧНИК').toUpperCase();
     $('thumbRow').innerHTML = pictures.map(function (url, index) {
       return '<button class="thumb ' + (index === 0 ? 'selected' : '') + '" data-photo="' + index + '" aria-label="Фото ' + (index + 1) + '"><img src="' + escapeHtml(url) + '" alt=""></button>';
     }).join('');
@@ -157,7 +172,7 @@
     $('listingKind').textContent = item.kind === 'house' ? 'ЧАСТНЫЙ ДОМ' : 'КВАРТИРА';
     $('propertyTitle').textContent = (item.rooms || (item.kind === 'house' ? 'Дом' : 'Квартира')) + ', ' + String(item.area).replace('.', ',') + ' м²';
     $('propertyLocation').textContent = [item.city, item.district || item.region].filter(Boolean).join(' · ');
-    $('sourceBadge').textContent = item.isDemo ? 'DEMO' : String(item.source || 'ИСТОЧНИК').toUpperCase();
+    $('sourceBadge').textContent = String(item.source || 'ИСТОЧНИК').toUpperCase();
     var facts = [
       ['ПЛОЩАДЬ', String(item.area).replace('.', ',') + ' м²'],
       ['КОМНАТЫ', item.rooms || (item.kind === 'house' ? 'Дом' : '—')],
@@ -180,6 +195,7 @@
   }
   function renderPhotoThumbs() {
     var pictures = state.current.images || [];
+    if (!pictures.length) return;
     $('photoIndex').textContent = String(state.photo + 1).padStart(2, '0') + ' / ' + String(pictures.length).padStart(2, '0');
     $('listingPhoto').src = pictures[state.photo] || pictures[0] || '';
     Array.prototype.forEach.call(document.querySelectorAll('.thumb'), function (button) {
@@ -197,11 +213,58 @@
     var comparable = getFilteredListings().filter(function (item) {
       return item.id !== current.id && (item.currency || 'RUB') === currency;
     });
-    var candidate = comparable.length ? comparable[Math.floor(Math.random() * comparable.length)] : chooseRandom(state.used);
-    if (!candidate) { candidate = state.listings.filter(function (x) { return x.id !== current.id; })[0]; }
+    var candidate = comparable.length ? comparable[Math.floor(Math.random() * comparable.length)] : null;
+    if (!candidate) {
+      candidate = state.listings.find(function (item) {
+        return item.id !== current.id && (item.currency || 'RUB') === currency;
+      }) || null;
+    }
     state.compare = candidate;
-    $('compareTarget').innerHTML = '<img src="' + escapeHtml(candidate.images[0]) + '" alt=""><span><b>' + escapeHtml(candidate.title) + '</b><small>' + escapeHtml(candidate.city + ' · ' + formatCompact(candidate.area)) + ' м² · ' + escapeHtml(formatMoney(candidate.price, candidate.currency)) + '</small></span>';
-    $('lowerButton').disabled = false; $('higherButton').disabled = false;
+    state.comparePhotos = { left: 0, right: 0 };
+  }
+
+  function comparePropertyCard(item, side, revealRight) {
+    var photos = item.images || [];
+    var photoIndex = state.comparePhotos[side] || 0;
+    var hasPhotos = photos.length > 0;
+    var photoContent = hasPhotos
+      ? '<img class="compare-main-image" data-side-image="' + side + '" src="' + escapeHtml(photos[photoIndex] || photos[0]) + '" alt="' + escapeHtml(item.title) + '">' +
+        (photos.length > 1 ? '<button class="compare-photo-nav previous" data-photo-nav="' + side + '" data-direction="-1" aria-label="Предыдущее фото">‹</button><button class="compare-photo-nav next" data-photo-nav="' + side + '" data-direction="1" aria-label="Следующее фото">›</button>' : '') +
+        '<span class="compare-photo-count">' + (photoIndex + 1) + ' / ' + photos.length + '</span>' +
+        '<span class="compare-photo-source">' + escapeHtml(item.imageNote || 'ФОТО ИЗ ОБЪЯВЛЕНИЯ') + '</span>'
+      : '<div class="compare-no-photo"><span class="no-photo-mark">▧</span><b>Галерея не загружена</b><small>Посмотри фотографии в оригинальном объявлении.</small><a href="' + escapeHtml(item.sourceUrl || portalSearchUrl(item)) + '" target="_blank" rel="noopener noreferrer">Открыть фотографии ↗</a></div>';
+    var thumbs = photos.length > 1 ? '<div class="compare-thumbnails">' + photos.map(function (url, index) {
+      return '<button type="button" class="' + (index === photoIndex ? 'selected' : '') + '" data-side-photo="' + side + '" data-photo-index="' + index + '" aria-label="Фото ' + (index + 1) + '"><img src="' + escapeHtml(url) + '" alt=""></button>';
+    }).join('') + '</div>' : '';
+    var floor = item.floor ? item.floor + (item.buildingFloors ? ' / ' + item.buildingFloors : '') : '—';
+    var currency = currencySymbol(item.currency);
+    var price = side === 'left' ? formatMoney(item.price, item.currency) : '??? ' + currency;
+    var revealedPrice = side === 'right' && revealRight ? formatMoney(item.price, item.currency) : '';
+    var priceBlock = side === 'right'
+      ? '<div class="compare-price-block secret-price"><span>ЦЕНА ПРОДАВЦА</span><strong class="' + (revealRight ? 'hidden' : '') + '" data-price-secret>??? ' + currency + '</strong><strong class="revealed-price ' + (revealRight ? '' : 'hidden') + '" data-price-revealed>' + revealedPrice + '</strong></div>'
+      : '<div class="compare-price-block"><span>ЦЕНА В ОБЪЯВЛЕНИИ</span><strong>' + escapeHtml(price) + '</strong></div>';
+    var factList = [
+      ['ПЛОЩАДЬ', String(item.area).replace('.', ',') + ' м²'],
+      ['КОМНАТЫ', item.rooms || '—'],
+      ['ЭТАЖ', floor],
+      ['ГОД', item.year || '—']
+    ];
+    return '<article class="compare-property-card ' + (side === 'left' ? 'reference-card' : 'mystery-card') + '" data-side-card="' + side + '">' +
+      '<div class="compare-property-media">' + photoContent + '</div>' + thumbs +
+      '<div class="compare-property-content">' +
+        '<div class="compare-property-tags"><span>' + (item.kind === 'house' ? 'ДОМ' : 'КВАРТИРА') + '</span><span>' + escapeHtml(item.city) + '</span><b>' + (side === 'left' ? 'ОБЪЕКТ А' : 'ОБЪЕКТ Б') + '</b></div>' +
+        '<h3>' + escapeHtml(item.title) + '</h3><p class="compare-location">' + escapeHtml([item.city, item.district || item.region].filter(Boolean).join(' · ')) + '</p>' +
+        '<div class="compare-facts">' + factList.map(function (fact) { return '<div><span>' + escapeHtml(fact[0]) + '</span><b>' + escapeHtml(fact[1]) + '</b></div>'; }).join('') + '</div>' +
+        priceBlock +
+        '<a class="compare-source-link" href="' + escapeHtml(item.sourceUrl || portalSearchUrl(item)) + '" target="_blank" rel="noopener noreferrer">Источник · ' + escapeHtml(item.source || 'объявление') + ' ↗</a>' +
+      '</div></article>';
+  }
+
+  function renderCompareArena(revealRight) {
+    if (!state.compare || !state.current) return;
+    $('compareCards').innerHTML = comparePropertyCard(state.compare, 'left', false) + comparePropertyCard(state.current, 'right', !!revealRight);
+    $('compareArenaScore').textContent = state.score.toLocaleString('ru-RU');
+    $('compareArena').dataset.revealed = revealRight ? 'true' : 'false';
   }
   function submitGuess(value, fromChat) {
     if (state.revealed || !state.current) return false;
@@ -217,30 +280,35 @@
     $('yourAnswer').textContent = formatMoney(guess, state.current.currency);
     $('errorPercent').textContent = Math.round(error) + '%';
     $('roundPoints').textContent = '+' + points;
-    $('revealStatus').textContent = error < 5 ? 'ПОЧТИ ИДЕАЛЬНО' : error < 20 ? 'ОЧЕНЬ БЛИЗКО' : error < 50 ? 'НЕПЛОХАЯ ОЦЕНКА' : error < 100 ? 'ЕСТЬ КУДА РАСТИ' : 'ПОКА ДАЛЕКО';
-    $('resultMark').textContent = error < 20 ? '✦' : '↗';
+    var resultState = error <= 10 ? 'great' : error <= 35 ? 'close' : 'miss';
+    $('revealCard').dataset.resultState = resultState;
+    $('revealStatus').textContent = error <= 5 ? 'ПОЧТИ ИДЕАЛЬНО' : error <= 10 ? 'ОЧЕНЬ БЛИЗКО' : error <= 35 ? 'ЕСТЬ ПРИБЛИЖЕНИЕ' : 'СИЛЬНЫЙ ПРОМАХ';
+    $('resultMark').textContent = resultState === 'great' ? '✓' : resultState === 'close' ? '≈' : '×';
     $('scoreValue').textContent = String(state.score).padStart(4, '0');
     $('guessCard').classList.add('hidden'); $('revealCard').classList.remove('hidden');
+    $('revealCard').classList.remove('reveal-in'); void $('revealCard').offsetWidth; $('revealCard').classList.add('reveal-in');
     if (state.twitchEnabled) revealSpectatorResults();
     return true;
   }
   function submitCompare(isHigher) {
     if (state.revealed || !state.current || !state.compare) return;
-    state.revealed = true; state.chatAccepting = false;
+    state.revealed = true;
+    state.chatAccepting = false;
+    clearInterval(state.timerId);
     var actualHigher = Number(state.current.price) > Number(state.compare.price);
     var correct = actualHigher === isHigher;
     var points = correct ? 1000 : 0;
     state.score += points;
     state.roundScores.push({ points: points, error: correct ? 0 : 100, guess: null, price: Number(state.current.price) });
-    $('lowerButton').disabled = true; $('higherButton').disabled = true;
-    $('realPrice').textContent = formatMoney(state.current.price, state.current.currency);
-    $('yourAnswer').textContent = isHigher ? 'ДОРОЖЕ' : 'ДЕШЕВЛЕ';
-    $('errorPercent').textContent = correct ? 'Верно' : 'Неверно · ' + (actualHigher ? 'дороже' : 'дешевле');
-    $('roundPoints').textContent = '+' + points;
-    $('revealStatus').textContent = correct ? 'ТАК И ЕСТЬ!' : 'НЕ УГАДАЛИ';
-    $('resultMark').textContent = correct ? '✦' : '↗';
+    $('compareHigherButton').disabled = true;
+    $('compareLowerButton').disabled = true;
+    $('compareDecision').dataset.result = correct ? 'correct' : 'wrong';
+    $('compareFeedback').classList.remove('hidden');
+    $('compareFeedback').innerHTML = '<span class="compare-result-mark">' + (correct ? '✓' : '×') + '</span><div><b>' + (correct ? 'Верно!' : 'Не угадал') + '</b><p>Правая квартира ' + (actualHigher ? 'дороже' : 'дешевле') + '. ' + escapeHtml(formatMoney(state.current.price, state.current.currency)) + ' против ' + escapeHtml(formatMoney(state.compare.price, state.compare.currency)) + '.</p><small>' + (correct ? '+1 000 очков' : '0 очков') + '</small></div>';
+    $('compareNextRound').classList.remove('hidden');
+    $('compareArenaScore').textContent = state.score.toLocaleString('ru-RU');
     $('scoreValue').textContent = String(state.score).padStart(4, '0');
-    $('compareCard').classList.add('hidden'); $('revealCard').classList.remove('hidden');
+    renderCompareArena(true);
     if (state.twitchEnabled) revealSpectatorResults();
   }
   function startTimer() {
@@ -254,16 +322,27 @@
         clearInterval(state.timerId); state.chatAccepting = false;
         $('timerValue').textContent = '0';
         if (!state.revealed) {
-          state.revealed = true;
-          $('guessCard').classList.add('hidden');
-          $('compareCard').classList.add('hidden');
-          $('realPrice').textContent = formatMoney(state.current.price, state.current.currency);
-          $('yourAnswer').textContent = 'Ответы зрителей';
-          $('errorPercent').textContent = 'Время вышло';
-          $('roundPoints').textContent = '—';
-          $('revealStatus').textContent = 'ВРЕМЯ ВЫШЛО';
-          $('resultMark').textContent = '✦';
-          $('revealCard').classList.remove('hidden');
+          if (state.mode === 'compare') {
+            state.revealed = true;
+            $('compareDecision').dataset.result = 'timeout';
+            $('compareFeedback').classList.remove('hidden');
+            $('compareFeedback').innerHTML = '<span class="compare-result-mark">⌛</span><div><b>Время вышло</b><p>Правая квартира стоит ' + escapeHtml(formatMoney(state.current.price, state.current.currency)) + '.</p></div>';
+            $('compareHigherButton').disabled = true;
+            $('compareLowerButton').disabled = true;
+            $('compareNextRound').classList.remove('hidden');
+            renderCompareArena(true);
+          } else {
+            state.revealed = true;
+            $('guessCard').classList.add('hidden');
+            $('realPrice').textContent = formatMoney(state.current.price, state.current.currency);
+            $('yourAnswer').textContent = 'Ответы зрителей';
+            $('errorPercent').textContent = 'Время вышло';
+            $('roundPoints').textContent = '—';
+            $('revealStatus').textContent = 'ВРЕМЯ ВЫШЛО';
+            $('resultMark').textContent = '⌛';
+            $('revealCard').dataset.resultState = 'close';
+            $('revealCard').classList.remove('hidden');
+          }
         }
         revealSpectatorResults();
       }
@@ -462,7 +541,7 @@
     $('importOpenSecondary').addEventListener('click', function () { openModal('importModal'); });
     $('catalogFile').addEventListener('change', function (event) { if (event.target.files && event.target.files[0]) importCatalog(event.target.files[0]); });
     $('downloadTemplate').addEventListener('click', function () { downloadFile('guess-the-price-template.json', JSON.stringify(templateRecord(), null, 2)); });
-    $('resetCatalog').addEventListener('click', function () { localStorage.removeItem('gtp-custom-catalog'); state.listings = state.demoListings.slice(); state.customImported = false; updateCatalogStats(); $('importMessage').textContent = 'Демо-каталог восстановлен.'; toast('Демо-каталог восстановлен'); });
+    $('resetCatalog').addEventListener('click', function () { localStorage.removeItem('gtp-custom-catalog'); state.listings = state.demoListings.slice(); state.customImported = false; updateCatalogStats(); $('importMessage').textContent = 'Базовый каталог восстановлен.'; toast('Базовый каталог восстановлен'); });
     $('profileButton').addEventListener('click', function () { $('playerNameInput').value = state.player; $('twitchChannel').value = state.chatChannel; openModal('profileModal'); });
     $('saveProfile').addEventListener('click', function () {
       state.player = String($('playerNameInput').value || 'Игрок').trim().slice(0, 24) || 'Игрок';
