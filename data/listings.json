@@ -1,558 +1,5 @@
 [
   {
-    "id": "demo-01",
-    "title": "Студия с панорамными окнами",
-    "city": "Москва",
-    "region": "Москва",
-    "district": "Измайлово",
-    "price": 7850000,
-    "area": 23.1,
-    "rooms": "Студия",
-    "floor": 4,
-    "buildingFloors": 5,
-    "year": 1953,
-    "material": "Кирпич",
-    "kind": "apartment",
-    "lat": 55.7947,
-    "lon": 37.7994,
-    "description": "Компактная студия после ремонта. Тихий двор, большие окна и удобный выезд к метро.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-02",
-    "title": "Светлая двухкомнатная квартира",
-    "city": "Санкт-Петербург",
-    "region": "Санкт-Петербург",
-    "district": "Московский район",
-    "price": 11900000,
-    "area": 52.4,
-    "rooms": "2 комнаты",
-    "floor": 8,
-    "buildingFloors": 12,
-    "year": 2016,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 59.8421,
-    "lon": 30.3164,
-    "description": "Просторная кухня-гостиная, застеклённая лоджия и благоустроенная территория.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-03",
-    "title": "Дом с террасой и участком",
-    "city": "Казань",
-    "region": "Республика Татарстан",
-    "district": "Советский район",
-    "price": 18400000,
-    "area": 146,
-    "rooms": "5 комнат",
-    "floor": 1,
-    "buildingFloors": 2,
-    "year": 2021,
-    "material": "Газобетон",
-    "kind": "house",
-    "lat": 55.7961,
-    "lon": 49.2105,
-    "description": "Двухэтажный загородный дом с террасой, парковкой и участком.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-04",
-    "title": "Однокомнатная квартира у парка",
-    "city": "Екатеринбург",
-    "region": "Свердловская область",
-    "district": "Втузгородок",
-    "price": 5650000,
-    "area": 36.8,
-    "rooms": "1 комната",
-    "floor": 6,
-    "buildingFloors": 9,
-    "year": 1988,
-    "material": "Панель",
-    "kind": "apartment",
-    "lat": 56.8374,
-    "lon": 60.6531,
-    "description": "Уютная квартира в жилом районе рядом с парком и остановками транспорта.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-05",
-    "title": "Трёхкомнатная квартира в центре",
-    "city": "Новосибирск",
-    "region": "Новосибирская область",
-    "district": "Центральный район",
-    "price": 13600000,
-    "area": 82.6,
-    "rooms": "3 комнаты",
-    "floor": 12,
-    "buildingFloors": 18,
-    "year": 2020,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 55.0302,
-    "lon": 82.9204,
-    "description": "Большая кухня-гостиная, две спальни и вид на город с верхнего этажа.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-06",
-    "title": "Небольшой дом рядом с лесом",
-    "city": "Пермь",
-    "region": "Пермский край",
-    "district": "Мотовилихинский район",
-    "price": 6900000,
-    "area": 91,
-    "rooms": "4 комнаты",
-    "floor": 1,
-    "buildingFloors": 1,
-    "year": 2012,
-    "material": "Брус",
-    "kind": "house",
-    "lat": 58.0645,
-    "lon": 56.3538,
-    "description": "Одноэтажный деревянный дом с просторной кухней и хозяйственной постройкой.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-07",
-    "title": "Квартира с видом на Волгу",
-    "city": "Самара",
-    "region": "Самарская область",
-    "district": "Октябрьский район",
-    "price": 9200000,
-    "area": 61.5,
-    "rooms": "2 комнаты",
-    "floor": 15,
-    "buildingFloors": 20,
-    "year": 2019,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 53.2185,
-    "lon": 50.1392,
-    "description": "Две изолированные комнаты, панорамное остекление и закрытый двор.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-08",
-    "title": "Студия в новом жилом комплексе",
-    "city": "Краснодар",
-    "region": "Краснодарский край",
-    "district": "Фестивальный микрорайон",
-    "price": 4850000,
-    "area": 27.3,
-    "rooms": "Студия",
-    "floor": 10,
-    "buildingFloors": 16,
-    "year": 2023,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 45.0611,
-    "lon": 38.9706,
-    "description": "Новая отделка, двор без машин и коммерческая инфраструктура на первых этажах.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-09",
-    "title": "Загородный коттедж с гаражом",
-    "city": "Тюмень",
-    "region": "Тюменская область",
-    "district": "Дербыши",
-    "price": 22900000,
-    "area": 188,
-    "rooms": "6 комнат",
-    "floor": 1,
-    "buildingFloors": 2,
-    "year": 2022,
-    "material": "Кирпич",
-    "kind": "house",
-    "lat": 57.1522,
-    "lon": 65.6651,
-    "description": "Коттедж с гаражом, котельной и благоустроенным участком.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-10",
-    "title": "Двухкомнатная квартира у набережной",
-    "city": "Ростов-на-Дону",
-    "region": "Ростовская область",
-    "district": "Набережная",
-    "price": 10100000,
-    "area": 57.2,
-    "rooms": "2 комнаты",
-    "floor": 5,
-    "buildingFloors": 14,
-    "year": 2017,
-    "material": "Монолит-кирпич",
-    "kind": "apartment",
-    "lat": 47.2184,
-    "lon": 39.7114,
-    "description": "Квартира с отдельной кухней и лоджией в пешей доступности от набережной.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-11",
-    "title": "Просторная квартира в новостройке",
-    "city": "Москва",
-    "region": "Москва",
-    "district": "Коммунарка",
-    "price": 16700000,
-    "area": 68.9,
-    "rooms": "2 комнаты",
-    "floor": 17,
-    "buildingFloors": 24,
-    "year": 2024,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 55.5686,
-    "lon": 37.4831,
-    "description": "Новый жилой комплекс, кухня-гостиная и две гардеробные зоны.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-12",
-    "title": "Семейная квартира в кирпичном доме",
-    "city": "Воронеж",
-    "region": "Воронежская область",
-    "district": "Коминтерновский район",
-    "price": 7400000,
-    "area": 74.3,
-    "rooms": "3 комнаты",
-    "floor": 3,
-    "buildingFloors": 9,
-    "year": 2005,
-    "material": "Кирпич",
-    "kind": "apartment",
-    "lat": 51.6907,
-    "lon": 39.1843,
-    "description": "Три комнаты, балкон и спокойный двор. Рядом школа и остановка.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-13",
-    "title": "Дом для большой семьи",
-    "city": "Уфа",
-    "region": "Республика Башкортостан",
-    "district": "Нагаево",
-    "price": 12600000,
-    "area": 132,
-    "rooms": "5 комнат",
-    "floor": 1,
-    "buildingFloors": 2,
-    "year": 2018,
-    "material": "Газобетон",
-    "kind": "house",
-    "lat": 54.6941,
-    "lon": 55.8622,
-    "description": "Дом с пятью комнатами, кухней-гостиной и небольшим садом.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-14",
-    "title": "Квартира с дизайнерским ремонтом",
-    "city": "Сочи",
-    "region": "Краснодарский край",
-    "district": "Центральный район",
-    "price": 26300000,
-    "area": 49.5,
-    "rooms": "2 комнаты",
-    "floor": 7,
-    "buildingFloors": 12,
-    "year": 2021,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 43.5855,
-    "lon": 39.7231,
-    "description": "Современный интерьер, балкон и вид на зелёный район города.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-15",
-    "title": "Однокомнатная квартира в спальном районе",
-    "city": "Челябинск",
-    "region": "Челябинская область",
-    "district": "Курчатовский район",
-    "price": 3850000,
-    "area": 34.1,
-    "rooms": "1 комната",
-    "floor": 2,
-    "buildingFloors": 10,
-    "year": 1997,
-    "material": "Панель",
-    "kind": "apartment",
-    "lat": 55.1802,
-    "lon": 61.3137,
-    "description": "Практичная планировка, балкон и благоустроенная территория.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-16",
-    "title": "Большой дом с панорамным остеклением",
-    "city": "Владивосток",
-    "region": "Приморский край",
-    "district": "Пригород",
-    "price": 31900000,
-    "area": 205,
-    "rooms": "6 комнат",
-    "floor": 1,
-    "buildingFloors": 2,
-    "year": 2020,
-    "material": "Каркас",
-    "kind": "house",
-    "lat": 43.1155,
-    "lon": 131.8855,
-    "description": "Двухэтажный дом с панорамными окнами и террасой.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-17",
-    "title": "Квартира в историческом квартале",
-    "city": "Калининград",
-    "region": "Калининградская область",
-    "district": "Ленинградский район",
-    "price": 8900000,
-    "area": 48.6,
-    "rooms": "2 комнаты",
-    "floor": 4,
-    "buildingFloors": 6,
-    "year": 2008,
-    "material": "Кирпич",
-    "kind": "apartment",
-    "lat": 54.7201,
-    "lon": 20.5101,
-    "description": "Квартира в малоэтажном доме с закрытой территорией.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-18",
-    "title": "Студия в новом квартале",
-    "city": "Иркутск",
-    "region": "Иркутская область",
-    "district": "Свердловский район",
-    "price": 4300000,
-    "area": 25.8,
-    "rooms": "Студия",
-    "floor": 9,
-    "buildingFloors": 17,
-    "year": 2022,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 52.2571,
-    "lon": 104.2674,
-    "description": "Небольшая студия с чистовой отделкой и видом на город.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-19",
-    "title": "Квартира с большой кухней",
-    "city": "Нижний Новгород",
-    "region": "Нижегородская область",
-    "district": "Автозаводский район",
-    "price": 6350000,
-    "area": 56.2,
-    "rooms": "2 комнаты",
-    "floor": 6,
-    "buildingFloors": 9,
-    "year": 2001,
-    "material": "Панель",
-    "kind": "apartment",
-    "lat": 56.2452,
-    "lon": 43.8781,
-    "description": "Две комнаты, просторная кухня и застеклённый балкон.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-20",
-    "title": "Коттедж на окраине города",
-    "city": "Ярославль",
-    "region": "Ярославская область",
-    "district": "Заволжский район",
-    "price": 11200000,
-    "area": 118,
-    "rooms": "4 комнаты",
-    "floor": 1,
-    "buildingFloors": 2,
-    "year": 2015,
-    "material": "Кирпич",
-    "kind": "house",
-    "lat": 57.6412,
-    "lon": 39.9298,
-    "description": "Коттедж с гаражом и участком, подходит для круглогодичного проживания.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-21",
-    "title": "Евродвушка в современном ЖК",
-    "city": "Москва",
-    "region": "Москва",
-    "district": "Хорошёво-Мнёвники",
-    "price": 21800000,
-    "area": 43.7,
-    "rooms": "Евродвушка",
-    "floor": 19,
-    "buildingFloors": 28,
-    "year": 2025,
-    "material": "Монолит",
-    "kind": "apartment",
-    "lat": 55.7754,
-    "lon": 37.4742,
-    "description": "Кухня-гостиная, отдельная спальня и панорамный вид.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-22",
-    "title": "Дом с баней и летней кухней",
-    "city": "Петрозаводск",
-    "region": "Республика Карелия",
-    "district": "Древлянка",
-    "price": 8400000,
-    "area": 104,
-    "rooms": "4 комнаты",
-    "floor": 1,
-    "buildingFloors": 1,
-    "year": 2010,
-    "material": "Брус",
-    "kind": "house",
-    "lat": 61.7891,
-    "lon": 34.3469,
-    "description": "Деревянный дом с баней, верандой и садом.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-23",
-    "title": "Квартира в новом доме у метро",
-    "city": "Москва",
-    "region": "Москва",
-    "district": "Некрасовка",
-    "price": 10400000,
-    "area": 41.2,
-    "rooms": "1 комната",
-    "floor": 13,
-    "buildingFloors": 17,
-    "year": 2021,
-    "material": "Панель",
-    "kind": "apartment",
-    "lat": 55.7026,
-    "lon": 37.9265,
-    "description": "Однокомнатная квартира с лоджией, рядом метро и парк.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
-    "id": "demo-24",
-    "title": "Двухэтажный дом в пригороде",
-    "city": "Омск",
-    "region": "Омская область",
-    "district": "Кировский округ",
-    "price": 5900000,
-    "area": 96,
-    "rooms": "4 комнаты",
-    "floor": 1,
-    "buildingFloors": 2,
-    "year": 2009,
-    "material": "Блок",
-    "kind": "house",
-    "lat": 54.9885,
-    "lon": 73.3242,
-    "description": "Практичный дом для семьи с отдельной кухней и участком.",
-    "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "isDemo": true
-  },
-  {
     "id": "batumi-avenue-1008107",
     "title": "Студия в Avenue by Orbi",
     "city": "Батуми",
@@ -571,14 +18,10 @@
     "lat": 41.63566,
     "lon": 41.62113,
     "description": "Студия 31 м² в комплексе Avenue by Orbi. 27-й этаж, балкон, белый каркас. По описанию продавца, квартира подойдёт для собственного ремонта или инвестиции. Цена и наличие могут измениться — проверяй оригинал объявления.",
-    "images": [
-      "https://realting.com/uploads/images/2e7/001250189e838755bd5800f1bc7e5.webp",
-      "https://storage.googleapis.com/bd-ge-01/with-logo/construction-state-958x/128586.jpg"
-    ],
-    "imageNote": "ФОТО КОМПЛЕКСА · AVENUE BY ORBI",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/1008107",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/1008107"
   },
   {
     "id": "batumi-shartava-64500",
@@ -604,8 +47,7 @@
     ],
     "imageNote": "ФОТО ОБЪЕКТА · BATUMEMLAK",
     "source": "Batumemlak",
-    "sourceUrl": "https://batumemlak.com/ilan/shartava-1-satilik-10-daire-321-m2-18-kat-64500",
-    "isDemo": false
+    "sourceUrl": "https://batumemlak.com/ilan/shartava-1-satilik-10-daire-321-m2-18-kat-64500"
   },
   {
     "id": "batumi-intourist-1108803",
@@ -626,14 +68,10 @@
     "lat": 41.6375,
     "lon": 41.6127,
     "description": "40 м² на 8-м этаже Intourist Residence. В карточке указаны вид на море, тёплый пол и бытовая техника. На фото — интерьер из этого жилого комплекса, а не подтверждённая фотография именно этой квартиры.",
-    "images": [
-      "https://storage.googleapis.com/bd-ge-01/realty/1280x960/1019153.jpg",
-      "https://geoln.com/uploads/building_photos/a3df7ac2f12a4c33a7c03a6a6150ba37.thumbnail_big.jpg"
-    ],
-    "imageNote": "ФОТО КОМПЛЕКСА · INTOURIST RESIDENCE",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/1108803",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/1108803"
   },
   {
     "id": "batumi-boulevard-1125897",
@@ -654,14 +92,10 @@
     "lat": 41.6314,
     "lon": 41.6059,
     "description": "40 м², отдельная спальня, 6-й этаж. В описании объявления отмечены газифицированный дом, центральное отопление и посудомоечная машина. Фото показывает фасад жилого комплекса.",
-    "images": [
-      "https://batumi.estate/_next/image?q=70&url=https%3A%2F%2Fbatumi.estate%2Fmedia%2F5d04c696-a3dc-4cd2-8e1c-05e0cb6321af&w=3840",
-      "https://storage.googleapis.com/bd-ge-01/buildings-v2/2560x1920/34944.jpg"
-    ],
-    "imageNote": "ФОТО ФАСАДА · BOULEVARD RESIDENCE",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1125897",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1125897"
   },
   {
     "id": "batumi-oldcity-1087553",
@@ -682,13 +116,10 @@
     "lat": 41.6505,
     "lon": 41.6368,
     "description": "147,9 м² на 3-м этаже в Старом Батуми. В объявлении описаны три отдельные жилые зоны, три санузла, балконы, мебель и вид на исторический центр. Фото иллюстрирует интерьер района, а не подтверждённый интерьер этой квартиры.",
-    "images": [
-      "https://discoverbatumirealtor.com/files/shares/projectimages/sla-1327211c8846bc-647c-4f51-9475-d07f597ea779.jpg"
-    ],
-    "imageNote": "ИЛЛЮСТРАЦИЯ · OLD BATUMI",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1087553",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1087553"
   },
   {
     "id": "batumi-korter-781725",
@@ -709,14 +140,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 66 м², этаж 3 из 27 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/781725",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/781725"
   },
   {
     "id": "batumi-korter-790316",
@@ -737,14 +164,10 @@
     "lat": 41.645,
     "lon": 41.659,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 114 м², этаж 2 из 8 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/790316",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/790316"
   },
   {
     "id": "batumi-korter-792345",
@@ -765,14 +188,10 @@
     "lat": 41.6425,
     "lon": 41.6235,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 34 м², этаж 23 из 32 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/792345",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/792345"
   },
   {
     "id": "batumi-korter-214848",
@@ -793,14 +212,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 36.4 м², этаж 35 из 38 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/214848",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/214848"
   },
   {
     "id": "batumi-korter-826496",
@@ -821,14 +236,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 54.5 м², этаж 9 из 22 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826496",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826496"
   },
   {
     "id": "batumi-korter-826405",
@@ -849,14 +260,10 @@
     "lat": 41.645,
     "lon": 41.659,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 36.5 м², этаж 7 из 8 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826405",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826405"
   },
   {
     "id": "batumi-korter-822826",
@@ -877,14 +284,10 @@
     "lat": 41.6515,
     "lon": 41.6364,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 67 м², этаж 23 из 35 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-tower/822826",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-tower/822826"
   },
   {
     "id": "batumi-korter-808943",
@@ -905,14 +308,10 @@
     "lat": 41.6922,
     "lon": 41.7042,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 55.5 м², этаж 11 из 12 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/next-green/808943",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/next-green/808943"
   },
   {
     "id": "batumi-korter-672179",
@@ -933,14 +332,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 34 м², этаж 7 из 9 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-avangard/672179",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-avangard/672179"
   },
   {
     "id": "batumi-korter-764392",
@@ -961,14 +356,10 @@
     "lat": 41.6504,
     "lon": 41.634,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 57.5 м², этаж 11 из 13 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/764392",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/764392"
   },
   {
     "id": "batumi-korter-825352",
@@ -989,14 +380,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 32.4 м², этаж 13 из 23 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-sea-towers/825352",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-sea-towers/825352"
   },
   {
     "id": "batumi-korter-756721",
@@ -1017,14 +404,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 42 м², этаж 24 из 36 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/yalcin-star-residence/756721",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/yalcin-star-residence/756721"
   },
   {
     "id": "batumi-korter-807256",
@@ -1045,14 +428,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 36 м², этаж 11 из 15 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/807256",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/807256"
   },
   {
     "id": "batumi-korter-787303",
@@ -1073,14 +452,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 32 м², этаж 18 из 36 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/787303",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/787303"
   },
   {
     "id": "batumi-korter-798835",
@@ -1101,14 +476,10 @@
     "lat": 41.6922,
     "lon": 41.7042,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 70 м², этаж 7 из 12 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector/798835",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector/798835"
   },
   {
     "id": "batumi-korter-214861",
@@ -1129,14 +500,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 30.7 м², этаж 23 из 45 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/214861",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/214861"
   },
   {
     "id": "batumi-korter-822819",
@@ -1157,14 +524,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 40.73 м², этаж 8 из 18 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/822819",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/822819"
   },
   {
     "id": "batumi-korter-781814",
@@ -1185,14 +548,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 46 м², этаж 18 из 45 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/781814",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/781814"
   },
   {
     "id": "batumi-korter-763256",
@@ -1213,14 +572,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 50 м², этаж 15 из 38 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/763256",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/763256"
   },
   {
     "id": "batumi-korter-762475",
@@ -1241,14 +596,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 57 м², этаж 22 из 28 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-tower/762475",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-tower/762475"
   },
   {
     "id": "batumi-korter-762466",
@@ -1269,14 +620,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 25 м², этаж 6 из 26 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-beach-panorama/762466",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-beach-panorama/762466"
   },
   {
     "id": "batumi-korter-297745",
@@ -1297,14 +644,10 @@
     "lat": 41.6504,
     "lon": 41.634,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 33.25 м², этаж 35 из 54 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/alliance-privilege/297745",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/alliance-privilege/297745"
   },
   {
     "id": "batumi-korter-726506",
@@ -1325,14 +668,10 @@
     "lat": 41.6425,
     "lon": 41.6235,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 74 м², этаж 28 из 32 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/726506",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/726506"
   },
   {
     "id": "batumi-korter-225117",
@@ -1353,14 +692,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 50 м², этаж 28 из 42 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-beach-tower/225117",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-beach-tower/225117"
   },
   {
     "id": "batumi-korter-22542",
@@ -1381,14 +716,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 40 м², этаж 5 из 13 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/22542",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/22542"
   },
   {
     "id": "batumi-korter-14884",
@@ -1409,14 +740,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 38 м², этаж 6 из 15 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/la-quinta-by-wyndham/14884",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/la-quinta-by-wyndham/14884"
   },
   {
     "id": "batumi-korter-49089",
@@ -1437,14 +764,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 44 м², этаж 4 из 14 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/49089",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/49089"
   },
   {
     "id": "batumi-korter-13294",
@@ -1465,14 +788,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 43 м², этаж 6 из 16 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/marina-club/13294",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/marina-club/13294"
   },
   {
     "id": "batumi-korter-410155",
@@ -1493,14 +812,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 40 м², этаж 8 из 18 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/410155",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/410155"
   },
   {
     "id": "batumi-korter-336193",
@@ -1521,14 +836,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 29 м², этаж 7 из 33 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/336193",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/336193"
   },
   {
     "id": "batumi-korter-29506",
@@ -1549,14 +860,10 @@
     "lat": 41.6922,
     "lon": 41.7042,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 48.6 м², этаж 4 из 15 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/29506",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/29506"
   },
   {
     "id": "batumi-korter-26756",
@@ -1577,14 +884,10 @@
     "lat": 41.6789,
     "lon": 41.7048,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 48.6 м², этаж 12 из 15 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/26756",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/26756"
   },
   {
     "id": "batumi-korter-699687",
@@ -1605,14 +908,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 62 м², этаж 40 из 53 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/699687",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/699687"
   },
   {
     "id": "batumi-korter-752059",
@@ -1633,14 +932,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 33.7 м², этаж 28 из 29 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/komunna-tower/752059",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/komunna-tower/752059"
   },
   {
     "id": "batumi-korter-734333",
@@ -1661,14 +956,10 @@
     "lat": 41.6402,
     "lon": 41.63,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 29.5 м², этаж 27 из 45 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/734333",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/734333"
   },
   {
     "id": "batumi-korter-648439",
@@ -1689,14 +980,10 @@
     "lat": 41.6402,
     "lon": 41.63,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 29.5 м², этаж 11 из 40 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/648439",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/648439"
   },
   {
     "id": "batumi-korter-756297",
@@ -1717,14 +1004,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 105 м², этаж 13 из 18 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/756297",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/756297"
   },
   {
     "id": "batumi-korter-429553",
@@ -1745,14 +1028,10 @@
     "lat": 41.6922,
     "lon": 41.7042,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 56.8 м², этаж 3 из 20 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector-megobroba/429553",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector-megobroba/429553"
   },
   {
     "id": "batumi-korter-750060",
@@ -1773,14 +1052,10 @@
     "lat": 41.6402,
     "lon": 41.63,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 47 м², этаж 14 из 16 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/modern-residence/750060",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/modern-residence/750060"
   },
   {
     "id": "batumi-korter-751205",
@@ -1801,14 +1076,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 28 м², этаж 8 из 15 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunrise/751205",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunrise/751205"
   },
   {
     "id": "batumi-korter-726954",
@@ -1829,14 +1100,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 29 м², этаж 25 из 36 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/726954",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/726954"
   },
   {
     "id": "batumi-korter-708021",
@@ -1857,14 +1124,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 46 м², этаж 9 из 18 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bi-residence/708021",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bi-residence/708021"
   },
   {
     "id": "batumi-korter-709135",
@@ -1885,14 +1148,10 @@
     "lat": 41.6504,
     "lon": 41.634,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 60 м², этаж 4 из 9 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/709135",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/709135"
   },
   {
     "id": "batumi-korter-741907",
@@ -1913,14 +1172,10 @@
     "lat": 41.6425,
     "lon": 41.6235,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 39 м², этаж 14 из 32 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/741907",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/741907"
   },
   {
     "id": "batumi-korter-742150",
@@ -1941,14 +1196,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 45 м², этаж 33 из 36 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/742150",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/742150"
   },
   {
     "id": "batumi-korter-756604",
@@ -1969,14 +1220,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 46.4 м², этаж 7 из 13 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/756604",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/756604"
   },
   {
     "id": "batumi-korter-678734",
@@ -1997,14 +1244,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 49 м², этаж 4 из 15 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/678734",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/678734"
   },
   {
     "id": "batumi-korter-603346",
@@ -2025,14 +1268,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 36 м², этаж 21 из 29 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/603346",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/603346"
   },
   {
     "id": "batumi-korter-529462",
@@ -2053,14 +1292,10 @@
     "lat": 41.6425,
     "lon": 41.6235,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 48 м², этаж 10 из 23 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gumbati-in-kheivani/529462",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gumbati-in-kheivani/529462"
   },
   {
     "id": "batumi-korter-262639",
@@ -2081,14 +1316,10 @@
     "lat": 41.6379,
     "lon": 41.6137,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 31.2 м², этаж 9 из 27 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-residence/262639",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-residence/262639"
   },
   {
     "id": "batumi-korter-765426",
@@ -2109,14 +1340,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 39.86 м², этаж 10 из 27 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/765426",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/765426"
   },
   {
     "id": "batumi-korter-757074",
@@ -2137,14 +1364,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 32.5 м², этаж 17 из 19 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/prime-residence/757074",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/prime-residence/757074"
   },
   {
     "id": "batumi-korter-383970",
@@ -2165,14 +1388,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 81.5 м², этаж 11 из 29 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/383970",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/383970"
   },
   {
     "id": "batumi-korter-571308",
@@ -2193,14 +1412,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 38 м², этаж 10 из 15 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunset/571308",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunset/571308"
   },
   {
     "id": "batumi-korter-422991",
@@ -2221,14 +1436,10 @@
     "lat": 41.6504,
     "lon": 41.634,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 106 м², этаж 2 из 11 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/422991",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/422991"
   },
   {
     "id": "batumi-korter-625988",
@@ -2249,14 +1460,10 @@
     "lat": 41.6402,
     "lon": 41.63,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 32 м², этаж 22 из 40 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-towers/625988",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-towers/625988"
   },
   {
     "id": "batumi-korter-707107",
@@ -2277,14 +1484,10 @@
     "lat": 41.6258,
     "lon": 41.6005,
     "description": "Карточка предложения с Korter. В параметрах указаны площадь 47 м², этаж 8 из 30 и цена в долларах США. Фото в игре иллюстративное; характеристики, актуальную цену и наличие проверяй на странице объявления.",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/707107",
-    "isDemo": false
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/707107"
   },
   {
     "id": "cian-omsk-324385811",
@@ -2305,13 +1508,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-omsk-330503644",
@@ -2332,13 +1531,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-omsk-328509592",
@@ -2359,13 +1554,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-omsk-328898772",
@@ -2386,13 +1577,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-omsk-329804175",
@@ -2413,13 +1600,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-omsk-330392760",
@@ -2440,13 +1623,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-omsk-330023227",
@@ -2467,13 +1646,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-omsk-310251430",
@@ -2494,13 +1669,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-nn-331544178",
@@ -2521,13 +1692,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-nn-313521722",
@@ -2548,13 +1715,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-nn-332377243",
@@ -2575,13 +1738,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-nn-329662543",
@@ -2602,13 +1761,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-samara-316812024",
@@ -2629,13 +1784,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-samara-332359124",
@@ -2656,13 +1807,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-ufa-320756856",
@@ -2683,13 +1830,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-ufa-331911319",
@@ -2710,13 +1853,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-perm-330675719",
@@ -2737,13 +1876,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-perm-329462090",
@@ -2764,13 +1899,9 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
-    "images": [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
-    ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
   },
   {
     "id": "cian-nsk-331603313",
@@ -2791,12 +1922,245 @@
     "kind": "apartment",
     "year": null,
     "material": "Не указано",
+    "images": [],
+    "imageNote": "Фотографии смотри в оригинальном объявлении",
+    "source": "Циан"
+  },
+  {
+    "id": "ss-32525547",
+    "title": "2-комнатная квартира в Intourist Residence",
+    "city": "Батуми",
+    "region": "Аджария, Грузия",
+    "country": "Georgia",
+    "district": "Химшиашвили · ул. Пиросмани, 17",
+    "price": 86000,
+    "currency": "USD",
+    "area": 40,
+    "rooms": "2 комнаты",
+    "floor": 25,
+    "buildingFloors": 40,
+    "year": 2023,
+    "material": "Монолит",
+    "kind": "apartment",
+    "lat": 41.6375,
+    "lon": 41.6127,
+    "description": "40 м² с отдельной спальней и балконом в Intourist Residence. В объявлении указаны мебель, оборудованная кухня, центральное отопление и вид на море. Фото — из галереи объявления SS.ge.",
     "images": [
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+      "https://static.ss.ge/20250625/3_69378cf9-fd89-41d2-a8f0-44e0366b36b0_Thumb.jpg",
+      "https://static.ss.ge/20250625/19_8e8dcf08-1783-4917-91f9-d9652bd8fd68_Thumb.jpg",
+      "https://static.ss.ge/20250625/9_5de280b6-be78-4b4b-9698-7875b237a100_Thumb.jpg",
+      "https://static.ss.ge/20250625/1_881eb3e8-1254-4505-9cf3-de64ecc8cb1d_Thumb.jpg",
+      "https://static.ss.ge/20250625/4_7ed8b2d3-b06d-43e4-a175-b49ccbd9b6f0_Thumb.jpg",
+      "https://static.ss.ge/20250625/6_8dd47671-f308-4593-b909-3c5ec1ee8c52_Thumb.jpg",
+      "https://static.ss.ge/20250625/18_afbcea9c-f51a-4c3d-9e49-1b633c79f321_Thumb.jpg",
+      "https://static.ss.ge/20250625/1_06ac8442-4965-450c-a9bc-59b2f9622863_Thumb.jpg",
+      "https://static.ss.ge/20250625/6_10134ce9-454d-4276-9ad9-9563ad93846c_Thumb.jpg",
+      "https://static.ss.ge/20250625/8_4d08a000-41b0-43cf-86a9-55f0aff4544e_Thumb.jpg",
+      "https://static.ss.ge/20250625/6_3ab58fd6-3733-4b47-b52b-699a1566db8e_Thumb.jpg"
     ],
-    "imageNote": "ИЛЛЮСТРАТИВНОЕ ФОТО · НЕ ФОТО КОНКРЕТНОЙ КВАРТИРЫ",
-    "source": "Циан",
-    "isDemo": false
+    "source": "SS.ge",
+    "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-32525547",
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+  },
+  {
+    "id": "ss-37648281",
+    "title": "2-комнатная квартира в Химшиашвили",
+    "city": "Батуми",
+    "region": "Аджария, Грузия",
+    "country": "Georgia",
+    "district": "Химшиашвили",
+    "price": 68000,
+    "currency": "USD",
+    "area": 40,
+    "rooms": "2 комнаты",
+    "floor": 10,
+    "buildingFloors": 15,
+    "year": null,
+    "material": "Монолит",
+    "kind": "apartment",
+    "lat": 41.6375,
+    "lon": 41.6127,
+    "description": "40 м², одна спальня, 10-й этаж из 15. В объявлении отмечены свежий ремонт, балкон, мебель, встроенная кухня и центральное отопление. Фото — из галереи SS.ge.",
+    "images": [
+      "https://static.ss.ge/20261211/4_59c511a7-c7a4-4cb6-8d5e-9f172c18d92c_Thumb.jpg",
+      "https://static.ss.ge/20261211/15_f6997ad3-c12a-4b1b-b414-d534c5aba6bd_Thumb.jpg",
+      "https://static.ss.ge/20261211/18_e67c8355-08a3-42a6-8b66-a0e2ee9fde81_Thumb.jpg",
+      "https://static.ss.ge/20261211/19_1cd645cc-b374-42a6-b76f-3fc641511862_Thumb.jpg",
+      "https://static.ss.ge/20261211/12_d34e76ea-b825-4aac-a4ce-81f0fc980972_Thumb.jpg",
+      "https://static.ss.ge/20261211/12_3eef0634-406f-4639-9eae-57a326653f9c_Thumb.jpg",
+      "https://static.ss.ge/20261211/6_dd1d7794-d807-4ad6-9385-dc7b2be78c89_Thumb.jpg",
+      "https://static.ss.ge/20261211/19_be573ea9-1380-492b-a58a-dd9e6623f74c_Thumb.jpg",
+      "https://static.ss.ge/20261211/1_69b04cc7-a2b2-42a8-949c-d3c7e7c96370_Thumb.jpg",
+      "https://static.ss.ge/20261211/5_aa3be32b-238f-42b9-aa88-19c35b3e2326_Thumb.jpg",
+      "https://static.ss.ge/20261211/0_b55f19d8-0d42-48e7-8d24-af9cd340a3aa_Thumb.jpg",
+      "https://static.ss.ge/20261211/6_4d7126af-d34c-4b46-9360-6a6a042d02b1_Thumb.jpg",
+      "https://static.ss.ge/20261211/0_d1ba02b9-c8b8-4a2e-8503-a64660f48fde_Thumb.jpg",
+      "https://static.ss.ge/20261211/15_1f02206b-62f1-473b-bbc2-764bea561900_Thumb.jpg",
+      "https://static.ss.ge/20261211/14_acaa5b2b-ecc9-4306-a788-631988ebabe0_Thumb.jpg"
+    ],
+    "source": "SS.ge",
+    "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37648281",
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+  },
+  {
+    "id": "ss-37559050",
+    "title": "2-комнатная квартира в Химшиашвили",
+    "city": "Батуми",
+    "region": "Аджария, Грузия",
+    "country": "Georgia",
+    "district": "Химшиашвили · ул. Химшиашвили, 1",
+    "price": 72000,
+    "currency": "USD",
+    "area": 40,
+    "rooms": "2 комнаты",
+    "floor": 10,
+    "buildingFloors": 15,
+    "year": null,
+    "material": "Монолит",
+    "kind": "apartment",
+    "lat": 41.6375,
+    "lon": 41.6127,
+    "description": "40 м², две комнаты и одна спальня, 10-й этаж из 15. В карточке отмечены свежий ремонт, балкон, мебель, встроенная кухня, центральное отопление и газ.",
+    "images": [
+      "https://static.ss.ge/20261203/5_965108be-6dd6-434d-b562-6783cfaad5ae_Thumb.jpg",
+      "https://static.ss.ge/20261203/0_761c6bb1-dd8c-42b8-92fb-37b405d8c81c_Thumb.jpg",
+      "https://static.ss.ge/20261203/2_58cabed9-d3d3-49c4-bbb1-dabe45e1a702_Thumb.jpg",
+      "https://static.ss.ge/20261203/14_6d229d2f-8f72-47da-9ab3-a540b6b361d2_Thumb.jpg",
+      "https://static.ss.ge/20261203/13_38845cdf-8c06-434b-be99-452d8a93206d_Thumb.jpg",
+      "https://static.ss.ge/20261203/9_324e1bbf-4c01-4073-8390-62426450e548_Thumb.jpg",
+      "https://static.ss.ge/20261203/4_bda66a3d-4c66-46c1-9abd-0a1837ce0e20_Thumb.jpg",
+      "https://static.ss.ge/20261203/12_8ac39472-2ab4-4f00-9372-6cdb48b89fba_Thumb.jpg",
+      "https://static.ss.ge/20261203/7_1883cfc6-f9e0-4af3-94e5-fb7d40dc2aa7_Thumb.jpg",
+      "https://static.ss.ge/20261203/3_8fb4d6b0-d6bc-4c91-a394-32231f40cb48_Thumb.jpg",
+      "https://static.ss.ge/20261203/9_41e91366-92a9-4559-b6c2-14f41b011f41_Thumb.jpg",
+      "https://static.ss.ge/20261203/5_646e0a94-cf4b-47f6-a3b9-ef53929fac4a_Thumb.jpg",
+      "https://static.ss.ge/20261203/5_63473da4-215e-4448-9e1e-f1aff2445807_Thumb.jpg"
+    ],
+    "source": "SS.ge",
+    "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37559050",
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+  },
+  {
+    "id": "ss-37660660",
+    "title": "2-комнатная квартира на улице Шартава",
+    "city": "Батуми",
+    "region": "Аджария, Грузия",
+    "country": "Georgia",
+    "district": "Багратиони · ул. Шартава, 30",
+    "price": 215000,
+    "currency": "GEL",
+    "area": 40,
+    "rooms": "2 комнаты",
+    "floor": 3,
+    "buildingFloors": 30,
+    "year": null,
+    "material": "Монолит",
+    "kind": "apartment",
+    "lat": 41.6425,
+    "lon": 41.6235,
+    "description": "40 м², две комнаты, 3-й этаж из 30. В объявлении SS.ge указаны свежий ремонт, балкон, встроенная кухня, мебель, центральное отопление и газ. Цена в лари.",
+    "images": [
+      "https://static.ss.ge/20261213/13_e0bb02a4-8fe3-4fe7-a62f-290c90c67af3_Thumb.jpg",
+      "https://static.ss.ge/20261213/6_3e53e462-8663-4cbd-a4d8-5f0a271dc339_Thumb.jpg",
+      "https://static.ss.ge/20261213/1_394da0c4-3a34-4887-b8af-5e8e75dec216_Thumb.jpg",
+      "https://static.ss.ge/20261213/13_865d6fdf-cc46-4ea4-a305-c252adb3e436_Thumb.jpg",
+      "https://static.ss.ge/20261213/12_bf2f5fb1-773d-4620-94e8-9496942e3bed_Thumb.jpg",
+      "https://static.ss.ge/20261213/18_be02883c-8660-4c3d-a4b1-67d52d2c07_Thumb.jpg",
+      "https://static.ss.ge/20261213/13_ba13cfe1-1330-45cb-ade9-6ca530495e7e_Thumb.jpg",
+      "https://static.ss.ge/20261213/5_31ae5aa3-b4db-4fe5-8a8a-2012ece74cb1_Thumb.jpg",
+      "https://static.ss.ge/20261213/11_7dbbba44-3c4c-4080-b7ef-a345fecd09bc_Thumb.jpg",
+      "https://static.ss.ge/20261213/0_5233402e-4723-492b-bc4e-6382cd927741_Thumb.jpg",
+      "https://static.ss.ge/20261213/9_6a1b8cd6-8ac2-465c-be05-f25f44ecb74_Thumb.jpg",
+      "https://static.ss.ge/20261213/12_d878398d-bdea-47d8-8653-5fdd0aba0f3_Thumb.jpg",
+      "https://static.ss.ge/20261213/5_93534193-a2cd-4b28-aff3-b07bcd9fd66a_Thumb.jpg",
+      "https://static.ss.ge/20261213/14_edc0b53c-a950-4a58-ab46-a1bb31ba0f14_Thumb.jpg",
+      "https://static.ss.ge/20261213/8_7b127026-bfa9-4541-af6c-a4b5ec144647_Thumb.jpg"
+    ],
+    "source": "SS.ge",
+    "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37660660",
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+  },
+  {
+    "id": "ss-37382470",
+    "title": "2-комнатная квартира на улице Инасаридзе",
+    "city": "Батуми",
+    "region": "Аджария, Грузия",
+    "country": "Georgia",
+    "district": "Химшиашвили · ул. Инасаридзе",
+    "price": 67000,
+    "currency": "USD",
+    "area": 40,
+    "rooms": "2 комнаты",
+    "floor": 19,
+    "buildingFloors": 23,
+    "year": null,
+    "material": "Монолит",
+    "kind": "apartment",
+    "lat": 41.6388,
+    "lon": 41.6151,
+    "description": "40 м², две комнаты, одна спальня, 19-й этаж из 23. В объявлении указаны мебель, техника, балкон, отопление и лифт.",
+    "images": [
+      "https://static.ss.ge/20261118/1_ffe9901a-d5f9-4ba1-a478-5cb490f87936_Thumb.jpg",
+      "https://static.ss.ge/20261118/6_5f987813-7949-4cd0-bb4b-db8374fe351e_Thumb.jpg",
+      "https://static.ss.ge/20261118/9_b077915b-3a3c-4a8a-85b9-1b7ada564f80_Thumb.jpg",
+      "https://static.ss.ge/20261118/0_3ef6b0d8-d5e6-41d7-9b2e-d99cec1d5f6d_Thumb.jpg",
+      "https://static.ss.ge/20261118/19_31fde6ab-4a14-491e-bdc1-9df4a93fae57_Thumb.jpg",
+      "https://static.ss.ge/20261118/0_ab27f672-14e2-4f2b-a12a-5a304424e6c3_Thumb.jpg"
+    ],
+    "source": "SS.ge",
+    "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Batumi-37382470",
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+  },
+  {
+    "id": "korter-intourist-202093",
+    "title": "2-комнатная квартира в Intourist Residence",
+    "city": "Батуми",
+    "region": "Аджария, Грузия",
+    "country": "Georgia",
+    "district": "Химшиашвили · ул. Пиросмани, 17",
+    "price": 88000,
+    "currency": "USD",
+    "area": 40,
+    "rooms": "2 комнаты",
+    "floor": null,
+    "buildingFloors": 38,
+    "year": 2023,
+    "material": "Монолит",
+    "kind": "apartment",
+    "lat": 41.6375,
+    "lon": 41.6127,
+    "description": "40 м² в Intourist Residence. Две комнаты и отдельная спальня. Фотография — из галереи конкретного объявления.",
+    "images": [
+      "https://storage.googleapis.com/bd-ge-01/realty/1280x960/1910747.jpg"
+    ],
+    "source": "Korter",
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/202093",
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+  },
+  {
+    "id": "korter-intourist-584441",
+    "title": "2-комнатная квартира в Intourist Residence",
+    "city": "Батуми",
+    "region": "Аджария, Грузия",
+    "country": "Georgia",
+    "district": "Химшиашвили · ул. Пиросмани, 17",
+    "price": 88000,
+    "currency": "USD",
+    "area": 40,
+    "rooms": "2 комнаты",
+    "floor": null,
+    "buildingFloors": 38,
+    "year": 2023,
+    "material": "Монолит",
+    "kind": "apartment",
+    "lat": 41.6375,
+    "lon": 41.6127,
+    "description": "40 м² в Intourist Residence. Фото спальни относится к конкретной карточке объявления.",
+    "images": [
+      "https://storage.googleapis.com/bd-ge-01/realty/1280x960/5771983.jpg"
+    ],
+    "source": "Korter",
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/584441",
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
   }
 ]
