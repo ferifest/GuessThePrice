@@ -87,11 +87,15 @@
   }
   function updateCatalogStats() {
     var count = state.listings.length;
-    $('catalogCount').textContent = count + ' объектов';
-    $('statListings').textContent = count;
-    $('footerCatalog').textContent = 'КАТАЛОГ · ' + count;
+    var filteredCount = getFilteredListings().length;
+    var demoCount = state.listings.filter(function(item) { return item.isDemo; }).length;
+    var batumiCount = state.listings.filter(function(item) { return String(item.city || '').toLowerCase() === 'батуми'; }).length;
+    $('catalogCount').textContent = filteredCount + ' объектов';
+    $('statListings').textContent = filteredCount;
+    $('footerCatalog').textContent = 'В ПОДБОРКЕ · ' + filteredCount;
+    $('filterCount').textContent = filteredCount + ' объявлений по выбранным фильтрам';
     $('bestScore').textContent = state.best;
-    $('demoNote').textContent = state.customImported ? 'Импортированный каталог активен в этом браузере. Цены не публикуются до ответа.' : 'В каталоге 24 тестовых примера и 5 объявлений из Батуми. Проверь актуальность цены по ссылке на источник.';
+    $('demoNote').textContent = count + ' карточек в базе · ' + demoCount + ' демонстрационных · ' + (count - demoCount) + ' со ссылками на источники · Батуми: ' + batumiCount + '. Актуальность цены проверяй на странице объявления.';
   }
   function chooseRandom(exclude) {
     var filtered = getFilteredListings().filter(function (item) { return exclude.indexOf(item.id) === -1; });
@@ -469,8 +473,8 @@
     });
     $('connectChat').addEventListener('click', openChat);
     document.querySelectorAll('#modeSelect button').forEach(function (button) { button.addEventListener('click', function () { state.mode = button.dataset.mode; selectButton('#modeSelect', button); }); });
-    document.querySelectorAll('#kindSelect button').forEach(function (button) { button.addEventListener('click', function () { state.kind = button.dataset.kind; selectButton('#kindSelect', button); }); });
-    document.querySelectorAll('#regionSelect button').forEach(function (button) { button.addEventListener('click', function () { state.region = button.dataset.region; selectButton('#regionSelect', button); }); });
+    document.querySelectorAll('#kindSelect button').forEach(function (button) { button.addEventListener('click', function () { state.kind = button.dataset.kind; selectButton('#kindSelect', button); updateCatalogStats(); }); });
+    document.querySelectorAll('#regionSelect button').forEach(function (button) { button.addEventListener('click', function () { state.region = button.dataset.region; selectButton('#regionSelect', button); updateCatalogStats(); }); });
     document.querySelectorAll('#timerSelect button').forEach(function (button) { button.addEventListener('click', function () { selectButton('#timerSelect', button); state.timer = Number(button.dataset.seconds); }); });
     $('twitchMode').addEventListener('change', function () { if (this.checked) openModal('profileModal'); });
     $('guessInput').addEventListener('keydown', function (event) { if (event.key === 'Enter') { event.preventDefault(); $('guessForm').requestSubmit(); } });
