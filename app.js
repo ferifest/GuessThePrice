@@ -534,6 +534,28 @@
     document.querySelectorAll('.quick-values button').forEach(function (button) { button.addEventListener('click', function () { $('guessInput').value = formatCompact(Number(button.dataset.value)); }); });
     $('lowerButton').addEventListener('click', function () { submitCompare(false); });
     $('higherButton').addEventListener('click', function () { submitCompare(true); });
+    $('compareLowerButton').addEventListener('click', function () { submitCompare(false); });
+    $('compareHigherButton').addEventListener('click', function () { submitCompare(true); });
+    $('compareNextRound').addEventListener('click', nextRound);
+    $('compareCards').addEventListener('click', function (event) {
+      var nav = event.target.closest('[data-photo-nav]');
+      if (nav) {
+        var side = nav.dataset.photoNav;
+        var item = side === 'left' ? state.compare : state.current;
+        var length = (item.images || []).length;
+        if (length > 1) {
+          state.comparePhotos[side] = (state.comparePhotos[side] + Number(nav.dataset.direction) + length) % length;
+          renderCompareArena(state.revealed);
+        }
+        return;
+      }
+      var thumb = event.target.closest('[data-side-photo]');
+      if (thumb) {
+        var sideName = thumb.dataset.sidePhoto;
+        state.comparePhotos[sideName] = Number(thumb.dataset.photoIndex);
+        renderCompareArena(state.revealed);
+      }
+    });
     $('mapOpen').addEventListener('click', openMap);
     document.querySelectorAll('[data-close]').forEach(function (button) { button.addEventListener('click', function () { closeModal(button.dataset.close); }); });
     document.querySelectorAll('.modal-backdrop').forEach(function (backdrop) { backdrop.addEventListener('click', function (event) { if (event.target === backdrop) backdrop.classList.remove('open'); }); });
