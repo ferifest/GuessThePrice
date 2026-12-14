@@ -74,31 +74,46 @@
     ['homeView', 'gameView', 'finishView'].forEach(function (id) { $(id).classList.toggle('active', id === name); });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
+  function matchesFilters(item, kind, region) {
+    var selectedKind = kind || state.kind;
+    var selectedRegion = region || state.region;
+    var kindOk = selectedKind === 'all' || (selectedKind === 'apartment' ? item.kind !== 'house' : item.kind === 'house');
+    var city = String(item.city || '').toLowerCase();
+    var isMoscow = city === 'москва' || city.indexOf('москва') === 0 || item.isMoscow === true;
+    var isBatumi = city === 'батуми' || item.country === 'Georgia' || item.country === 'Грузия';
+    var regionOk = selectedRegion === 'all' ||
+      (selectedRegion === 'moscow' ? isMoscow : selectedRegion === 'batumi' ? isBatumi : !isMoscow);
+    return kindOk && regionOk && Number(item.price) > 0;
+  }
   function getFilteredListings() {
-    return state.listings.filter(function (item) {
-      var kindOk = state.kind === 'all' || (state.kind === 'apartment' ? item.kind !== 'house' : item.kind === 'house');
-      var city = String(item.city || '').toLowerCase();
-      var isMoscow = city === 'москва' || city.indexOf('москва') === 0 || item.isMoscow === true;
-      var isBatumi = city === 'батуми' || item.country === 'Georgia' || item.country === 'Грузия';
-      var regionOk = state.region === 'all' ||
-        (state.region === 'moscow' ? isMoscow : state.region === 'batumi' ? isBatumi : !isMoscow);
-      return kindOk && regionOk && Number(item.price) > 0 && Array.isArray(item.images) && item.images.length > 0;
-    });
+    return state.listings.filter(function (item) { return matchesFilters(item); });
   }
   function updateCatalogStats() {
     var count = state.listings.length;
-    var filteredCount = getFilteredListings().length;
+    var filtered = getFilteredListings();
+    var filteredCount = filtered.length;
+    var playableCount = filtered.filter(function(item) { return Array.isArray(item.images) && item.images.length > 0; }).length;
     var photoCount = state.listings.filter(function(item) { return Array.isArray(item.images) && item.images.length > 0; }).length;
     var batumiCount = state.listings.filter(function(item) { return String(item.city || '').toLowerCase() === 'батуми'; }).length;
-    $('catalogCount').textContent = filteredCount + ' объектов';
+    $('catalogCount').textContent = filteredCount + ' объявлений';
     $('statListings').textContent = filteredCount;
     $('footerCatalog').textContent = 'В ПОДБОРКЕ · ' + filteredCount;
-    $('filterCount').textContent = filteredCount + ' объявлений по выбранным фильтрам';
+    $('filterCount').textContent = filteredCount + ' объявлений · ' + playableCount + ' с фото для игры';
     $('bestScore').textContent = state.best;
-    $('catalogNote').textContent = count + ' объявлений в базе · ' + photoCount + ' с фотографиями в галерее · Батуми: ' + batumiCount + '. Актуальность цены проверяй на странице источника.';
+    $('catalogNote').textContent = count + ' объявлений в базе · ' + photoCount + ' с фотографиями · Батуми: ' + batumiCount + '. Цены и доступность проверяй в оригинале.';
+    document.querySelectorAll('#regionSelect button').forEach(function(button) {
+      var key = button.dataset.region;
+      var amount = state.listings.filter(function(item) { return matchesFilters(item, state.kind, key); }).length;
+      var label = button.dataset.countLabel || button.textContent.replace(/\s*\(\d+\)$/, '');
+      button.dataset.countLabel = label;
+      button.textContent = label + ' (' + amount + ')';
+      button.setAttribute('aria-label', label + ': ' + amount + ' объявлений');
+    });
   }
   function getPlayableListings() {
-    var all = getFilteredListings();
+    var all = getFilteredListings().filter(function(item) {
+      return Array.isArray(item.images) && item.images.length > 0;
+    });
     if (state.mode !== 'compare') return all;
     return all.filter(function (item) {
       return all.some(function (other) {
