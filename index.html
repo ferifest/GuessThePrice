@@ -91,7 +91,7 @@
         <div><span class="strip-number">A</span><span><b>Без повторов</b><small>В рамках одной игровой сессии</small></span></div>
         <div><span class="strip-number">B</span><span><b>Честный результат</b><small>Чем ближе ответ к цене, тем больше очков</small></span></div>
         <div><span class="strip-number">C</span><span><b>Карта и детали</b><small>Изучи район и характеристики объекта</small></span></div>
-        <p class="demo-note" id="demoNote">Тестовый каталог: примеры объектов для проверки игры. Импортируй реальные объявления в JSON.</p>
+        <p class="demo-note" id="demoNote">Объявления и фотографии привязаны к источникам. Актуальность цены и доступность объекта проверяй по оригиналу.</p>
       </section>
     </section>
 
@@ -101,15 +101,33 @@
         <div class="round-progress"><span id="roundLabel">РАУНД 01 / 05</span><div class="progress-track"><i id="progressBar"></i></div></div>
         <div class="score-pill"><span>ТВОИ ОЧКИ</span><b id="scoreValue">0000</b></div>
       </div>
-      <div class="game-layout">
+      <section class="compare-arena hidden" id="compareArena" aria-label="Сравнение двух объектов">
+        <div class="compare-arena-heading">
+          <div><span class="section-kicker">РЕЖИМ СРАВНЕНИЯ · 15 РАУНДОВ</span><h2>Две квартиры. Одно решение.</h2><p>Сравни фотографии, район и параметры. Цена правой квартиры скрыта.</p></div>
+          <div class="compare-arena-score"><span>СЧЁТ</span><b id="compareArenaScore">0</b></div>
+        </div>
+        <div class="compare-cards" id="compareCards"></div>
+        <div class="compare-decision" id="compareDecision">
+          <div class="compare-decision-copy"><span class="section-kicker">ТВОЙ ВЫБОР</span><h3>Правая квартира стоит…</h3><p>Сравнивай с ценой объекта слева. Валюта у обеих квартир одинаковая.</p></div>
+          <div class="compare-choice-buttons">
+            <button type="button" class="compare-choice higher" id="compareHigherButton"><span>↗</span><b>ДОРОЖЕ</b></button>
+            <button type="button" class="compare-choice lower" id="compareLowerButton"><span>↘</span><b>ДЕШЕВЛЕ</b></button>
+          </div>
+          <div class="compare-feedback hidden" id="compareFeedback"></div>
+          <button type="button" class="primary-button compare-next hidden" id="compareNextRound"><span>Следующий раунд</span><b>↗</b></button>
+        </div>
+      </section>
+
+      <div class="game-layout" id="gameLayout">
         <div class="listing-column">
-          <div class="listing-photo-wrap">
+          <div class="listing-photo-wrap" id="listingPhotoWrap">
             <img id="listingPhoto" src="" alt="Фотография объекта недвижимости">
+            <div class="listing-no-photo hidden" id="listingNoPhoto"><span>▧</span><b>Фотографии в карточке нет</b><small>Открой оригинал объявления, чтобы посмотреть галерею продавца.</small></div>
             <div class="photo-index" id="photoIndex">01 / 03</div>
             <button class="photo-arrow prev" id="photoPrev" aria-label="Предыдущее фото">‹</button>
             <button class="photo-arrow next" id="photoNext" aria-label="Следующее фото">›</button>
             <div class="photo-gradient"></div>
-            <div class="photo-label" id="photoLabel">ОБЪЯВЛЕНИЕ · ТЕСТОВЫЙ КАТАЛОГ</div>
+            <div class="photo-label" id="photoLabel">ОБЪЯВЛЕНИЕ · ОБЪЯВЛЕНИЕ · ИСТОЧНИК</div>
           </div>
           <div class="thumb-row" id="thumbRow"></div>
           <div class="listing-description">
@@ -122,7 +140,7 @@
           </div>
         </div>
         <aside class="answer-column">
-          <div class="property-heading"><div><span class="section-kicker" id="listingKind">КВАРТИРА</span><h2 id="propertyTitle">Студия, 23,1 м²</h2><p id="propertyLocation">Москва · Первомайская</p></div><span class="listing-badge" id="sourceBadge">DEMO</span></div>
+          <div class="property-heading"><div><span class="section-kicker" id="listingKind">КВАРТИРА</span><h2 id="propertyTitle">Студия, 23,1 м²</h2><p id="propertyLocation">Москва · Первомайская</p></div><span class="listing-badge" id="sourceBadge">ИСТОЧНИК</span></div>
           <div class="property-facts" id="propertyFacts"></div>
           <div class="answer-card" id="guessCard">
             <div class="answer-card-top"><div><span class="section-kicker">ТВОЯ ОЦЕНКА</span><h3>Сколько просит продавец?</h3></div><span class="currency-bubble">₽</span></div>
