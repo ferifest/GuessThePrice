@@ -3,7 +3,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var state = {
-    listings: [], demoListings: [], mode: 'guess', kind: 'all', region: 'all',
+    listings: [], defaultListings: [], mode: 'guess', kind: 'all', region: 'all',
     round: 0, totalRounds: 5, score: 0, roundScores: [], used: [], current: null,
     compare: null, photo: 0, comparePhotos: { left: 0, right: 0 }, compareResult: null, revealed: false, best: Number(localStorage.getItem('gtp-best') || 0),
     player: localStorage.getItem('gtp-player') || 'Игрок', timer: 60, timerId: null,
@@ -95,7 +95,7 @@
     $('footerCatalog').textContent = 'В ПОДБОРКЕ · ' + filteredCount;
     $('filterCount').textContent = filteredCount + ' объявлений по выбранным фильтрам';
     $('bestScore').textContent = state.best;
-    $('demoNote').textContent = count + ' объявлений в базе · ' + photoCount + ' с фотографиями в галерее · Батуми: ' + batumiCount + '. Актуальность цены проверяй на странице источника.';
+    $('catalogNote').textContent = count + ' объявлений в базе · ' + photoCount + ' с фотографиями в галерее · Батуми: ' + batumiCount + '. Актуальность цены проверяй на странице источника.';
   }
   function getPlayableListings() {
     var all = getFilteredListings();
@@ -167,6 +167,7 @@
     var pictures = item.images || [];
     $('listingPhoto').classList.toggle('hidden', !pictures.length);
     $('listingNoPhoto').classList.toggle('hidden', pictures.length > 0);
+    $('listingPhotoWrap').classList.toggle('no-photo', pictures.length === 0);
     $('listingPhoto').src = pictures[0] || '';
     $('listingPhoto').alt = item.title || 'Объект недвижимости';
     $('photoIndex').textContent = pictures.length ? '01 / ' + String(pictures.length).padStart(2, '0') : 'ФОТО В ИСТОЧНИКЕ';
@@ -455,7 +456,7 @@
     if (!item.id) item.id = 'import-' + Date.now() + '-' + index;
     item.price = price; item.area = area;
     item.kind = item.kind === 'house' ? 'house' : 'apartment';
-    item.isDemo = false;
+    delete item.isDemo;
     return '';
   }
   function importCatalog(file) {
@@ -577,7 +578,7 @@
     $('importOpenSecondary').addEventListener('click', function () { openModal('importModal'); });
     $('catalogFile').addEventListener('change', function (event) { if (event.target.files && event.target.files[0]) importCatalog(event.target.files[0]); });
     $('downloadTemplate').addEventListener('click', function () { downloadFile('guess-the-price-template.json', JSON.stringify(templateRecord(), null, 2)); });
-    $('resetCatalog').addEventListener('click', function () { localStorage.removeItem('gtp-custom-catalog'); state.listings = state.demoListings.slice(); state.customImported = false; updateCatalogStats(); $('importMessage').textContent = 'Базовый каталог восстановлен.'; toast('Базовый каталог восстановлен'); });
+    $('resetCatalog').addEventListener('click', function () { localStorage.removeItem('gtp-custom-catalog'); state.listings = state.defaultListings.slice(); state.customImported = false; updateCatalogStats(); $('importMessage').textContent = 'Базовый каталог восстановлен.'; toast('Базовый каталог восстановлен'); });
     $('profileButton').addEventListener('click', function () { $('playerNameInput').value = state.player; $('twitchChannel').value = state.chatChannel; openModal('profileModal'); });
     $('saveProfile').addEventListener('click', function () {
       state.player = String($('playerNameInput').value || 'Игрок').trim().slice(0, 24) || 'Игрок';
@@ -605,11 +606,11 @@
     try {
       var response = await fetch('./data/listings.json', { cache: 'no-store' });
       if (!response.ok) throw new Error('Не удалось загрузить каталог');
-      state.demoListings = await response.json();
-      state.listings = state.demoListings.slice();
+      state.defaultListings = await response.json();
+      state.listings = state.defaultListings.slice();
     } catch (error) {
       state.listings = [];
-      $('demoNote').textContent = 'Каталог не загрузился. Проверь, что data/listings.json опубликован вместе с сайтом.';
+      $('catalogNote').textContent = 'Каталог не загрузился. Проверь, что data/listings.json опубликован вместе с сайтом.';
       toast('Не удалось загрузить объявления');
     }
     updateCatalogStats();
