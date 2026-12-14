@@ -384,3 +384,21 @@
 .listing-no-photo>b { color:#e7ecdc; font:600 22px var(--display); letter-spacing:-.04em; }
 .listing-no-photo>small { max-width:370px; margin-top:10px; color:#899282; font-size:12px; line-height:1.75; }
 .listing-no-photo:after { content:'GUESS THE PRICE · PROPERTY SOURCE'; position:absolute; bottom:22px; color:rgba(255,255,255,.22); font:9px var(--mono); letter-spacing:.14em; }
+
+
+/* Refined motion and truthful catalog counters */
+#regionSelect button { position:relative; }
+#regionSelect button.selected { box-shadow:inset 0 0 0 1px rgba(192,238,72,.16),0 4px 14px rgba(0,0,0,.18); }
+#regionSelect button:not(.selected) { color:#aeb5a4; }
+#regionSelect button { transition:background .24s,color .24s,transform .24s,box-shadow .24s; }
+#regionSelect button:active,.segmented button:active { transform:scale(.97); }
+.setup-panel,.bottom-strip>div,.hero-stats>div { animation:softRise .65s cubic-bezier(.2,.8,.2,1) both; }
+.setup-panel { animation-delay:.08s; }
+.bottom-strip>div:nth-child(2) { animation-delay:.08s; }
+.bottom-strip>div:nth-child(3) { animation-delay:.16s; }
+.hero-stats>div:nth-child(2) { animation-delay:.08s; }
+.hero-stats>div:nth-child(3) { animation-delay:.16s; }
+@keyframes softRise { from {opacity:0;transform:translateY(12px)} to {opacity:1;transform:translateY(0)} }
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; }
+}
