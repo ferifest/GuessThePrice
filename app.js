@@ -43,7 +43,7 @@
   }
   function parsePrice(raw) {
     if (typeof raw === 'number') return raw > 0 ? raw : null;
-    var text = String(raw || '').toLowerCase().trim().replace(/\u00a0/g, '').replace(/\s+/g, '').replace(/[$₾₽]|руб\.?/g, '').replace(',', '.');
+    var text = String(raw || '').toLowerCase().trim().replace(/\u00a0/g, '').replace(/\s+/g, '').replace(/[$₾₽]|руб\.?/g, '').replace(/,(?=\d{3}(?:\D|$))/g, '').replace(',', '.');
     if (!text) return null;
     var match = text.match(/^(\d+(?:\.\d+)?)(.*)$/);
     if (!match) return null;
@@ -91,7 +91,7 @@
     $('statListings').textContent = count;
     $('footerCatalog').textContent = 'КАТАЛОГ · ' + count;
     $('bestScore').textContent = state.best;
-    $('demoNote').textContent = state.customImported ? 'Импортированный каталог активен в этом браузере. Цены не публикуются до ответа.' : 'Тестовый каталог: примеры объектов для проверки игры. Импортируй реальные объявления в JSON.';
+    $('demoNote').textContent = state.customImported ? 'Импортированный каталог активен в этом браузере. Цены не публикуются до ответа.' : 'В каталоге 24 тестовых примера и 5 объявлений из Батуми. Проверь актуальность цены по ссылке на источник.';
   }
   function chooseRandom(exclude) {
     var filtered = getFilteredListings().filter(function (item) { return exclude.indexOf(item.id) === -1; });
