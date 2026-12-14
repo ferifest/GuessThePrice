@@ -9,7 +9,7 @@
     player: localStorage.getItem('gtp-player') || 'Игрок', timer: 60, timerId: null,
     remaining: 60, twitchEnabled: false, socket: null, chatConnected: false,
     chatToken: '', chatChannel: 'ferifest', spectatorAnswers: new Map(),
-    spectatorScores: new Map(), map: null, mapMarker: null, customImported: false
+    spectatorScores: new Map(), chatAccepting: false, spectatorsScored: false, map: null, mapMarker: null, customImported: false
   };
 
   function formatMoney(value) {
@@ -79,7 +79,7 @@
   function startGame() {
     var pool = getFilteredListings();
     if (pool.length < 2) { toast('В этой подборке недостаточно объявлений. Выбери другие фильтры.'); return; }
-    state.round = 0; state.score = 0; state.roundScores = []; state.used = [];
+    state.round = 0; state.score = 0; state.roundScores = []; state.used = []; state.spectatorScores = new Map();
     state.twitchEnabled = $('twitchMode').checked;
     if (state.twitchEnabled) {
       $('spectatorPanel').classList.remove('hidden');
@@ -96,7 +96,7 @@
     var item = chooseRandom(state.used);
     if (!item) { finishGame(); return; }
     state.current = item; state.used.push(item.id); state.round += 1;
-    state.photo = 0; state.revealed = false; state.spectatorAnswers = new Map();
+    state.photo = 0; state.revealed = false; state.spectatorAnswers = new Map(); state.chatAccepting = state.twitchEnabled; state.spectatorsScored = false;
     state.remaining = state.timer;
     $('roundLabel').textContent = 'РАУНД ' + String(state.round).padStart(2, '0') + ' / ' + String(state.totalRounds).padStart(2, '0');
     $('progressBar').style.width = (state.round / state.totalRounds * 100) + '%';
@@ -169,14 +169,14 @@
     var candidate = chooseRandom(state.used);
     if (!candidate) { candidate = state.listings.filter(function (x) { return x.id !== current.id; })[0]; }
     state.compare = candidate;
-    $('compareTarget').innerHTML = '<img src="' + escapeHtml(candidate.images[0]) + '" alt=""><span><b>' + escapeHtml(candidate.title) + '</b><small>' + escapeHtml(candidate.city + ' · ' + formatCompact(candidate.area)) + ' м²</small></span>';
+    $('compareTarget').innerHTML = '<img src="' + escapeHtml(candidate.images[0]) + '" alt=""><span><b>' + escapeHtml(candidate.title) + '</b><small>' + escapeHtml(candidate.city + ' · ' + formatCompact(candidate.area)) + ' м² · ' + escapeHtml(formatMoney(candidate.price)) + '</small></span>';
     $('lowerButton').disabled = false; $('higherButton').disabled = false;
   }
   function submitGuess(value, fromChat) {
     if (state.revealed || !state.current) return false;
     var guess = parsePrice(value);
     if (!guess) return false;
-    state.revealed = true;
+    state.revealed = true; state.chatAccepting = false;
     clearInterval(state.timerId);
     var points = scoreFor(guess, Number(state.current.price));
     var error = Math.abs(guess - Number(state.current.price)) / Number(state.current.price) * 100;
@@ -195,7 +195,7 @@
   }
   function submitCompare(isHigher) {
     if (state.revealed || !state.current || !state.compare) return;
-    state.revealed = true;
+    state.revealed = true; state.chatAccepting = false;
     var actualHigher = Number(state.current.price) > Number(state.compare.price);
     var correct = actualHigher === isHigher;
     var points = correct ? 1000 : 0;
@@ -214,13 +214,13 @@
   }
   function startTimer() {
     clearInterval(state.timerId);
-    state.remaining = state.timer;
+    state.remaining = state.timer; state.chatAccepting = true;
     $('timerValue').textContent = state.remaining;
     state.timerId = setInterval(function () {
       state.remaining -= 1;
       $('timerValue').textContent = state.remaining;
       if (state.remaining <= 0) {
-        clearInterval(state.timerId);
+        clearInterval(state.timerId); state.chatAccepting = false;
         $('timerValue').textContent = '0';
         if (state.mode === 'guess') {
           revealSpectatorResults();
@@ -231,24 +231,44 @@
     }, 1000);
   }
   function receiveChatAnswer(nickname, message) {
-    if (!state.twitchEnabled || state.revealed || !state.current) return;
-    var guess = parsePrice(message);
-    if (!guess || guess < 100000 || guess > 100000000000) return;
-    state.spectatorAnswers.set(nickname.toLowerCase(), { name: nickname, guess: guess });
+    if (!state.twitchEnabled || !state.chatAccepting || state.revealed || !state.current) return;
+    var entry;
+    if (state.mode === 'compare') {
+      var answer = String(message || '').toLowerCase().trim();
+      if (/^(дороже|выше|больше|>)$/.test(answer)) entry = { name: nickname, isHigher: true };
+      else if (/^(дешевле|ниже|меньше|<)$/.test(answer)) entry = { name: nickname, isHigher: false };
+      else return;
+    } else {
+      var guess = parsePrice(message);
+      if (!guess || guess < 100000 || guess > 100000000000) return;
+      entry = { name: nickname, guess: guess };
+    }
+    state.spectatorAnswers.set(nickname.toLowerCase(), entry);
     $('spectatorCount').textContent = state.spectatorAnswers.size;
     $('spectatorNames').textContent = Array.from(state.spectatorAnswers.values()).map(function (x) { return x.name; }).slice(-8).join(', ') || 'Ожидаем ответы в чате…';
   }
   function revealSpectatorResults() {
-    if (!state.twitchEnabled) return;
-    var results = Array.from(state.spectatorAnswers.values()).map(function (entry) {
-      var points = state.mode === 'guess' ? scoreFor(entry.guess, Number(state.current.price)) : (state.compare ? ((entry.guess > Number(state.compare.price)) === (Number(state.current.price) > Number(state.compare.price)) ? 1000 : 0) : 0);
-      var previous = state.spectatorScores.get(entry.name.toLowerCase()) || { name: entry.name, score: 0, rounds: 0 };
-      previous.score += points; previous.rounds += 1;
-      state.spectatorScores.set(entry.name.toLowerCase(), previous);
-      return { name: entry.name, guess: entry.guess, points: points };
-    }).sort(function (a, b) { return b.points - a.points; });
-    $('spectatorResults').innerHTML = results.length ? results.slice(0, 10).map(function (entry) {
-      return '<div class="spectator-result-row"><span>' + escapeHtml(entry.name) + ' · ' + escapeHtml(formatCompact(entry.guess)) + '</span><b>+' + entry.points + '</b></div>';
+    if (!state.twitchEnabled || state.spectatorsScored) return;
+    state.chatAccepting = false;
+    state.spectatorsScored = true;
+    Array.from(state.spectatorAnswers.values()).forEach(function (entry) {
+      var points;
+      if (state.mode === 'guess') points = scoreFor(entry.guess, Number(state.current.price));
+      else {
+        var actualHigher = Number(state.current.price) > Number(state.compare.price);
+        points = entry.isHigher === actualHigher ? 1000 : 0;
+      }
+      var key = entry.name.toLowerCase();
+      var previous = state.spectatorScores.get(key) || { name: entry.name, score: 0, rounds: 0 };
+      previous.score += points;
+      previous.rounds += 1;
+      previous.lastPoints = points;
+      previous.lastAnswer = state.mode === 'guess' ? formatCompact(entry.guess) : (entry.isHigher ? 'дороже' : 'дешевле');
+      state.spectatorScores.set(key, previous);
+    });
+    var leaderboard = Array.from(state.spectatorScores.values()).sort(function (a, b) { return b.score - a.score; });
+    $('spectatorResults').innerHTML = leaderboard.length ? leaderboard.slice(0, 10).map(function (entry, index) {
+      return '<div class="spectator-result-row"><span>' + (index + 1) + '. ' + escapeHtml(entry.name) + ' · ' + escapeHtml(entry.lastAnswer || '') + '</span><b>' + entry.score + ' очк.</b></div>';
     }).join('') : '<div class="spectator-result-row"><span>Ответов за этот раунд нет</span><b>—</b></div>';
     $('spectatorResults').classList.remove('hidden');
   }
@@ -355,6 +375,7 @@
           if (line.indexOf('PING') === 0) { socket.send('PONG :tmi.twitch.tv\r\n'); return; }
           if (line.indexOf(' 001 ') > -1) {
             state.chatConnected = true;
+            if (state.twitchEnabled && state.current && !state.revealed && state.timer > 0) startTimer();
             $('chatMessage').textContent = 'Подключено к #' + channel + '. Чат слушается.';
             $('chatConnection').textContent = '● #' + channel + ' · онлайн';
             $('chatConnection').classList.add('connected');
