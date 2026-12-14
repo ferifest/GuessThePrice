@@ -4,7 +4,7 @@
     "title": "Студия в Avenue by Orbi",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Javakhishvili · Zhiuli Shartava Ave, 24",
     "price": 30000,
     "currency": "USD",
@@ -21,14 +21,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/1008107"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/1008107",
+    "status": "unverified"
   },
   {
     "id": "batumi-shartava-64500",
     "title": "Меблированная студия на Шартава",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Центр · Shartava",
     "price": 64500,
     "currency": "USD",
@@ -47,14 +48,15 @@
     ],
     "imageNote": "ФОТО ОБЪЕКТА · BATUMEMLAK",
     "source": "Batumemlak",
-    "sourceUrl": "https://batumemlak.com/ilan/shartava-1-satilik-10-daire-321-m2-18-kat-64500"
+    "sourceUrl": "https://batumemlak.com/ilan/shartava-1-satilik-10-daire-321-m2-18-kat-64500",
+    "status": "unverified"
   },
   {
     "id": "batumi-intourist-1108803",
     "title": "Однокомнатная квартира в Intourist Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Niko Pirosmani St, 17",
     "price": 74100,
     "currency": "USD",
@@ -71,14 +73,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/1108803"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/1108803",
+    "status": "unverified"
   },
   {
     "id": "batumi-boulevard-1125897",
     "title": "Двухкомнатная квартира в Boulevard Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Grigol Lortkipanidze St, 6a",
     "price": 75000,
     "currency": "USD",
@@ -95,14 +98,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1125897"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1125897",
+    "status": "unverified"
   },
   {
     "id": "batumi-oldcity-1087553",
     "title": "Большая квартира в Старом Батуми",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Old City · Noe Zhordania St, 19",
     "price": 430000,
     "currency": "USD",
@@ -119,14 +123,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1087553"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/1087553",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-781725",
     "title": "3-комнатная квартира в GWG Batumi",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Grigol Lortkipanidze St, 30",
     "price": 75900,
     "currency": "USD",
@@ -143,14 +148,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/781725"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/781725",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-790316",
     "title": "4-комнатная квартира на Galaction Tabidze",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Agmashenebeli · Galaction Tabidze St, 56",
     "price": 170000,
     "currency": "USD",
@@ -167,14 +173,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/790316"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/790316",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-792345",
     "title": "Студия Avenue by Orbi",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Javakhishvili · Zhiuli Shartava Ave, 26",
     "price": 29500,
     "currency": "USD",
@@ -191,14 +198,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/792345"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/avenue-by-orbi/792345",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-214848",
     "title": "Студия в Intourist Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Niko Pirosmani St, 17, Block A",
     "price": 80000,
     "currency": "USD",
@@ -215,14 +223,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/214848"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/214848",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-826496",
     "title": "3-комнатная квартира на Gorgiladze",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Zurab Gorgiladze St, 96",
     "price": 142000,
     "currency": "USD",
@@ -239,14 +248,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826496"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826496",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-826405",
     "title": "2-комнатная квартира на Aghmashenebeli",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Agmashenebeli · David Aghmashenebeli St, 13",
     "price": 67000,
     "currency": "USD",
@@ -263,14 +273,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826405"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/826405",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-822826",
     "title": "2-комнатная квартира в Batumi Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Old City · Egnate Ninoshvili St, 6",
     "price": 380000,
     "currency": "USD",
@@ -287,14 +298,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-tower/822826"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-tower/822826",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-808943",
     "title": "2-комнатная квартира в Next Green",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Mtsvane Kontskhi · Israphil Jincharadze St, 3",
     "price": 112000,
     "currency": "USD",
@@ -311,14 +323,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/next-green/808943"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/next-green/808943",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-672179",
     "title": "Квартира в Black Sea Avangard",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Rejeb Nizharaadze St, 25",
     "price": 62000,
     "currency": "USD",
@@ -335,14 +348,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-avangard/672179"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-avangard/672179",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-764392",
     "title": "2-комнатная квартира на Lermontov",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Rustaveli · Mikhail Lermontov St, 31/37",
     "price": 95000,
     "currency": "USD",
@@ -359,14 +373,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/764392"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/764392",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-825352",
     "title": "Квартира в Orbi Sea Towers",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Sherif Khimshiashvili St, 15a, Block A",
     "price": 59000,
     "currency": "USD",
@@ -383,14 +398,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-sea-towers/825352"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-sea-towers/825352",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-756721",
     "title": "2-комнатная квартира в Yalcin Star Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Niko Pirosmani St, 16a",
     "price": 95000,
     "currency": "USD",
@@ -407,14 +423,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/yalcin-star-residence/756721"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/yalcin-star-residence/756721",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-807256",
     "title": "Квартира в комплексе Rainbow",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Adlia Street, 6",
     "price": 56000,
     "currency": "USD",
@@ -431,14 +448,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/807256"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/807256",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-787303",
     "title": "Квартира в BlueSky Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Tbel Abuseridze St, 13",
     "price": 85000,
     "currency": "USD",
@@ -455,14 +473,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/787303"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/787303",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-798835",
     "title": "3-комнатная квартира в A.Sector",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Mtsvane Kontskhi · Akhalgazrdoba Street, 2b",
     "price": 120000,
     "currency": "USD",
@@ -479,14 +498,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector/798835"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector/798835",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-214861",
     "title": "Студия на Niko Pirosmani",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Niko Pirosmani St, 15",
     "price": 40000,
     "currency": "USD",
@@ -503,14 +523,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/214861"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/214861",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-822819",
     "title": "Квартира в Optima Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Adlia St, 14",
     "price": 43000,
     "currency": "USD",
@@ -527,14 +548,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/822819"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/822819",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-781814",
     "title": "2-комнатная квартира в Orbi City",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Sherif Khimshiashvili St, 7, Block D2",
     "price": 110000,
     "currency": "USD",
@@ -551,14 +573,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/781814"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/781814",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-763256",
     "title": "2-комнатная квартира в Intourist Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Niko Pirosmani St, 17, Block B",
     "price": 110000,
     "currency": "USD",
@@ -575,14 +598,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/763256"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/763256",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-762475",
     "title": "2-комнатная квартира в NBG Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Angisa 2nd Dead-end, 8",
     "price": 100000,
     "currency": "USD",
@@ -599,14 +623,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-tower/762475"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-tower/762475",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-762466",
     "title": "Студия в NBG Beach Panorama",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Angis 2nd Lane, 10",
     "price": 50000,
     "currency": "USD",
@@ -623,14 +648,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-beach-panorama/762466"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/nbg-beach-panorama/762466",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-297745",
     "title": "Студия в Alliance Privilege",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Rustaveli · Shota Rustaveli St, 42",
     "price": 133000,
     "currency": "USD",
@@ -647,14 +673,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/alliance-privilege/297745"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/alliance-privilege/297745",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-726506",
     "title": "3-комнатная квартира в Bagrationi Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Javakhishvili · Petre Bagrationi St, 131a",
     "price": 129000,
     "currency": "USD",
@@ -671,14 +698,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/726506"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/726506",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-225117",
     "title": "2-комнатная квартира в Orbi Beach Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Sherif Khimshiashvili St, 57",
     "price": 125000,
     "currency": "USD",
@@ -695,14 +723,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-beach-tower/225117"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-beach-tower/225117",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-22542",
     "title": "Студия в Batumi View",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Lech and Maria Kaczynski St, 8c",
     "price": 100000,
     "currency": "USD",
@@ -719,14 +748,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/22542"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/22542",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-14884",
     "title": "Студия в La Quinta by Wyndham",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Adlia Street, 1",
     "price": 58000,
     "currency": "USD",
@@ -743,14 +773,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/la-quinta-by-wyndham/14884"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/la-quinta-by-wyndham/14884",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-49089",
     "title": "Студия в Batumi View",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Lech and Maria Kaczynski St, 8",
     "price": 105000,
     "currency": "USD",
@@ -767,14 +798,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/49089"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/batumi-view/49089",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-13294",
     "title": "Студия в Marina Club",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Lech and Maria Kachinski St, 17a",
     "price": 85000,
     "currency": "USD",
@@ -791,14 +823,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/marina-club/13294"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/marina-club/13294",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-410155",
     "title": "Студия в Optima Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Adlia St, 14",
     "price": 44000,
     "currency": "USD",
@@ -815,14 +848,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/410155"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/410155",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-336193",
     "title": "Студия в BlueSky Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Tbel Abuseridze St, 13, Block A",
     "price": 63000,
     "currency": "USD",
@@ -839,14 +873,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/336193"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/336193",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-29506",
     "title": "2-комнатная квартира на Tamar Mepe Ave",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Mtsvane Kontskhi · Tamar Mepe Ave, 14",
     "price": 109000,
     "currency": "USD",
@@ -863,14 +898,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/29506"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/29506",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-26756",
     "title": "Квартира на Tamar Mepe Ave",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Makhinjauri · Tamar Mepe Ave, 14",
     "price": 96000,
     "currency": "USD",
@@ -887,14 +923,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/26756"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/26756",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-699687",
     "title": "3-комнатная квартира в Orbi City",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Sherif Khimshiashvili St, 7d",
     "price": 105000,
     "currency": "USD",
@@ -911,14 +948,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/699687"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-city/699687",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-752059",
     "title": "Студия в Komunna Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Angisa 3rd Lane, 10",
     "price": 54000,
     "currency": "USD",
@@ -935,14 +973,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/komunna-tower/752059"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/komunna-tower/752059",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-734333",
     "title": "Студия в Calligraphy Towers",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Bagrationi · Zhiuli Shartava Ave, 18, Tower B",
     "price": 61900,
     "currency": "USD",
@@ -959,14 +998,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/734333"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/734333",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-648439",
     "title": "Студия в Calligraphy Towers",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Bagrationi · Zhiuli Shartava Ave, 18, Tower C",
     "price": 37500,
     "currency": "USD",
@@ -983,14 +1023,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/648439"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/calligraphy-towers/648439",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-756297",
     "title": "4-комнатная квартира в Optima Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Adlia St, 14",
     "price": 128000,
     "currency": "USD",
@@ -1007,14 +1048,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/756297"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/optima-residence/756297",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-429553",
     "title": "2-комнатная квартира в A.Sector Megobroba",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Mtsvane Kontskhi · Megobroba St, 2",
     "price": 57000,
     "currency": "USD",
@@ -1031,14 +1073,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector-megobroba/429553"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/asector-megobroba/429553",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-750060",
     "title": "2-комнатная квартира в Modern Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Bagrationi · Vazha-Pshavela St, 53",
     "price": 75000,
     "currency": "USD",
@@ -1055,14 +1098,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/modern-residence/750060"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/modern-residence/750060",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-751205",
     "title": "Студия в Sunrise",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Rejeb Nizharaadze St, 18",
     "price": 41990,
     "currency": "USD",
@@ -1079,14 +1123,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunrise/751205"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunrise/751205",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-726954",
     "title": "Студия в BlueSky Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Tbel Abuseridze St, 13, Block B",
     "price": 78000,
     "currency": "USD",
@@ -1103,14 +1148,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/726954"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bluesky-tower/726954",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-708021",
     "title": "2-комнатная квартира в Bi Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Rejeb Nizharaadze St, 17",
     "price": 105000,
     "currency": "USD",
@@ -1127,14 +1173,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bi-residence/708021"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bi-residence/708021",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-709135",
     "title": "2-комнатная квартира на Ninoshvili",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Rustaveli · Egnate Ninoshvili St, 23a",
     "price": 182000,
     "currency": "USD",
@@ -1151,14 +1198,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/709135"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/709135",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-741907",
     "title": "Студия в Bagrationi Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Javakhishvili · Petre Bagrationi St, 131a",
     "price": 82000,
     "currency": "USD",
@@ -1175,14 +1223,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/741907"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/bagrationi-residence-batumi/741907",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-742150",
     "title": "2-комнатная квартира в BlueSky Tower",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Tbel Abuseridze St, 13, Block B",
     "price": 105000,
     "currency": "USD",
@@ -1199,14 +1248,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/742150"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/742150",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-756604",
     "title": "2-комнатная квартира в New Boulevard Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Zgvispiris St, 1",
     "price": 82000,
     "currency": "USD",
@@ -1223,14 +1273,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/756604"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/756604",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-678734",
     "title": "Студия в Rainbow",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Adlia Street, 6",
     "price": 44500,
     "currency": "USD",
@@ -1247,14 +1298,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/678734"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/rainbow/678734",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-603346",
     "title": "Студия в Real Palace Blue",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Angisa St, 95",
     "price": 49000,
     "currency": "USD",
@@ -1271,14 +1323,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/603346"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/603346",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-529462",
     "title": "2-комнатная квартира в Gumbati in Kheivani",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Javakhishvili · Petre Bagrationi St, 129b",
     "price": 83000,
     "currency": "USD",
@@ -1295,14 +1348,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gumbati-in-kheivani/529462"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gumbati-in-kheivani/529462",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-262639",
     "title": "Студия в Orbi Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Khimshiashvili · Iusup Kobaladze St, 2",
     "price": 50900,
     "currency": "USD",
@@ -1319,14 +1373,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-residence/262639"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/orbi-residence/262639",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-765426",
     "title": "2-комнатная квартира в GWG Batumi",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Grigol Lortkipanidze St, 30",
     "price": 55000,
     "currency": "USD",
@@ -1343,14 +1398,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/765426"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/gwg-batumi/765426",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-757074",
     "title": "Студия в Prime Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Zgvispiris St, 6a",
     "price": 52000,
     "currency": "USD",
@@ -1367,14 +1423,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/prime-residence/757074"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/prime-residence/757074",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-383970",
     "title": "3-комнатная квартира в Real Palace Blue",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Angisa St, 95",
     "price": 130400,
     "currency": "USD",
@@ -1391,14 +1448,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/383970"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/real-palace-blue/383970",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-571308",
     "title": "Студия в Sunset",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Rejeb Nizharaadze St, 20",
     "price": 60000,
     "currency": "USD",
@@ -1415,14 +1473,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunset/571308"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/sunset/571308",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-422991",
     "title": "4-комнатная квартира на Gorgasali",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Rustaveli · Vakhtang Gorgasali St, 159",
     "price": 297000,
     "currency": "USD",
@@ -1439,14 +1498,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/422991"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/422991",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-625988",
     "title": "Студия в Black Sea Towers",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Bagrationi · Zhiuli Shartava Ave, 16, Block B",
     "price": 54000,
     "currency": "USD",
@@ -1463,14 +1523,15 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-towers/625988"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/black-sea-towers/625988",
+    "status": "unverified"
   },
   {
     "id": "batumi-korter-707107",
     "title": "2-комнатная квартира в White House",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Airport District · Angisa 1st Lane, 82",
     "price": 78000,
     "currency": "USD",
@@ -1487,7 +1548,8 @@
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
     "source": "Korter",
-    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/707107"
+    "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/707107",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-324385811",
@@ -1510,7 +1572,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-330503644",
@@ -1533,7 +1597,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-328509592",
@@ -1556,7 +1622,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-328898772",
@@ -1579,7 +1647,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-329804175",
@@ -1602,7 +1672,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-330392760",
@@ -1625,7 +1697,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-330023227",
@@ -1648,7 +1722,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-omsk-310251430",
@@ -1671,7 +1747,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-nn-331544178",
@@ -1694,7 +1772,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-nn-313521722",
@@ -1717,7 +1797,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-nn-332377243",
@@ -1740,7 +1822,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-nn-329662543",
@@ -1763,7 +1847,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-samara-316812024",
@@ -1786,7 +1872,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-samara-332359124",
@@ -1809,7 +1897,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-ufa-320756856",
@@ -1832,7 +1922,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-ufa-331911319",
@@ -1855,7 +1947,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-perm-330675719",
@@ -1878,7 +1972,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-perm-329462090",
@@ -1901,7 +1997,9 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "cian-nsk-331603313",
@@ -1924,14 +2022,16 @@
     "material": "Не указано",
     "images": [],
     "imageNote": "Фотографии смотри в оригинальном объявлении",
-    "source": "Циан"
+    "source": "Циан",
+    "country": "Россия",
+    "status": "unverified"
   },
   {
     "id": "ss-32525547",
     "title": "2-комнатная квартира в Intourist Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили · ул. Пиросмани, 17",
     "price": 86000,
     "currency": "USD",
@@ -1960,14 +2060,15 @@
     ],
     "source": "SS.ge",
     "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-32525547",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "ss-37648281",
     "title": "2-комнатная квартира в Химшиашвили",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили",
     "price": 68000,
     "currency": "USD",
@@ -2000,14 +2101,15 @@
     ],
     "source": "SS.ge",
     "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37648281",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "ss-37559050",
     "title": "2-комнатная квартира в Химшиашвили",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили · ул. Химшиашвили, 1",
     "price": 72000,
     "currency": "USD",
@@ -2038,14 +2140,15 @@
     ],
     "source": "SS.ge",
     "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37559050",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "ss-37660660",
     "title": "2-комнатная квартира на улице Шартава",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Багратиони · ул. Шартава, 30",
     "price": 215000,
     "currency": "GEL",
@@ -2078,14 +2181,15 @@
     ],
     "source": "SS.ge",
     "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37660660",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "ss-37382470",
     "title": "2-комнатная квартира на улице Инасаридзе",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили · ул. Инасаридзе",
     "price": 67000,
     "currency": "USD",
@@ -2109,14 +2213,15 @@
     ],
     "source": "SS.ge",
     "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Batumi-37382470",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "korter-intourist-202093",
     "title": "2-комнатная квартира в Intourist Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили · ул. Пиросмани, 17",
     "price": 88000,
     "currency": "USD",
@@ -2135,14 +2240,15 @@
     ],
     "source": "Korter",
     "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/202093",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "korter-intourist-584441",
     "title": "2-комнатная квартира в Intourist Residence",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили · ул. Пиросмани, 17",
     "price": 88000,
     "currency": "USD",
@@ -2161,14 +2267,15 @@
     ],
     "source": "Korter",
     "sourceUrl": "https://korter.ge/en/apartments-for-sale-batumi/intourist-residence/584441",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "ss-37392566",
     "title": "2-комнатная квартира в Химшиашвили",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили",
     "price": 176000,
     "currency": "GEL",
@@ -2201,14 +2308,15 @@
     ],
     "source": "SS.ge",
     "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37392566",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   },
   {
     "id": "ss-37511326",
     "title": "2-комнатная квартира на улице Химшиашвили, 1",
     "city": "Батуми",
     "region": "Аджария, Грузия",
-    "country": "Georgia",
+    "country": "Грузия",
     "district": "Химшиашвили · ул. Химшиашвили, 1",
     "price": 194000,
     "currency": "GEL",
@@ -2241,6 +2349,7 @@
     ],
     "source": "SS.ge",
     "sourceUrl": "https://home.ss.ge/en/real-estate/2-room-Flat-For-Sale-Khimshiashvili-District-37511326",
-    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ"
+    "imageNote": "ФОТО ИЗ ГАЛЕРЕИ ОБЪЯВЛЕНИЯ",
+    "status": "unverified"
   }
 ]

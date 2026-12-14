@@ -1,0 +1,9 @@
+{
+  "name": "guess-the-price",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/catalog.test.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": { "playwright": "1.66.0" }
+}

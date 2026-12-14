@@ -402,3 +402,60 @@
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; }
 }
+
+/* Catalog settings and motion: shared graphite/lime tokens, no runtime animation library. */
+:root { --bg:#111310; --panel:#191c18; --motion-fast:160ms; --motion-enter:420ms; --ease-out:cubic-bezier(.22,.72,.25,1); }
+.setup-panel { background:linear-gradient(145deg,#21251e,#171a16 62%); border-color:#343a30; }
+.setup-panel .setup-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+.setup-group { min-width:0; }
+.region-group { grid-column:1/-1; border:0; padding:0; margin:0; }
+.region-group legend { margin-bottom:10px; }
+.geo-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.geo-grid label,.catalog-controls label { display:grid; gap:7px; min-width:0; color:#b6bdb0; font-size:12px; font-weight:650; }
+.geo-grid select,.catalog-controls select { width:100%; min-width:0; padding:0 10px; min-height:46px; font:inherit; color:var(--text); color-scheme:dark; border:1px solid #3e4939; border-radius:10px; background:#171b16; transition:border-color var(--motion-fast), background var(--motion-fast); }
+.geo-grid select:hover,.catalog-controls select:hover { border-color:#a1bf58; }
+.geo-grid select:disabled { opacity:.65; }
+.catalog-controls { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; align-items:end; }
+.catalog-controls .photo-filter { display:flex; align-items:center; min-height:46px; cursor:pointer; padding-left:8px; }
+.photo-filter input { accent-color:var(--lime); width:18px; height:18px; }
+.inventory { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:20px; gap:8px; }
+.inventory>div { display:grid; gap:8px; padding:13px clamp(7px,2vw,18px); background:#151814; border:1px solid #343e30; border-radius:12px; }
+.inventory span { color:#b6bdb0; font-size:clamp(10px,2.6vw,12px); line-height:1.4; }
+.inventory strong { color:var(--lime); font:700 clamp(20px,4vw,32px)/1 var(--display); font-variant-numeric:tabular-nums; }
+.setup-subtitle { max-width:28em; overflow-wrap:anywhere; }
+.primary-button:disabled { cursor:not-allowed; opacity:.5; transform:none; box-shadow:none; }
+:where(button,select,input,a,[role=button]):focus-visible { outline:2px solid var(--lime); outline-offset:3px; }
+.listing-no-photo,.compare-no-photo { pointer-events:none; }
+#gameView .property-heading h2,.listing-description h2,.compare-property-content h3,.compare-location { overflow-wrap:anywhere; }
+#homeView .in-view { animation:gtp-enter var(--motion-enter) var(--ease-out) both; }
+.spectator-result-row { animation:gtp-enter var(--motion-enter) var(--ease-out) both; }
+.spectator-result-row:nth-child(2) { animation-delay:35ms; }
+.spectator-result-row:nth-child(n+3) { animation-delay:70ms; }
+@keyframes gtp-enter { from { opacity:.55; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+@media (max-width:700px) {
+  .setup-panel .setup-grid { grid-template-columns:minmax(0,1fr); gap:16px; }
+  .geo-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .setup-subtitle { text-align:left; }
+  .photo-arrow,.compare-photo-nav { min-width:44px; min-height:44px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+}
+@media (max-width:440px) {
+  .topbar .topbar-actions { gap:6px; min-width:0; }
+  #profileName { display:none; }
+  .topbar .profile-button { min-width:44px; padding-inline:5px; justify-content:center; }
+  .topbar .icon-button { min-width:40px; }
+}
+
+.hero-shell { overflow:clip; }
+.catalog-toggles { display:flex; flex-wrap:wrap; gap:0 8px; }
+.verification-note { margin:10px 0 3px; color:#a4ae9d; font-size:11px; line-height:1.5; }
+.toggle-row:has(input:focus-visible) .toggle { outline:2px solid var(--lime); outline-offset:3px; }
+.hero-photo.photo-front { animation:gtp-cover 700ms var(--ease-out) both; }
+.hero-photo.photo-back { animation:gtp-cover 520ms var(--ease-out) 60ms both; }
+@keyframes gtp-cover { from { opacity:.25; filter:brightness(.68); } to { opacity:1; filter:brightness(1); } }
+@media (hover:hover) and (pointer:fine) {
+  .compare-property-card { transition:border-color var(--motion-fast) var(--ease-out), box-shadow var(--motion-fast) var(--ease-out); }
+  .compare-property-card:hover { border-color:#4e5d42; box-shadow:0 10px 28px #0003; }
+}
