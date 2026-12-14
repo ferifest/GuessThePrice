@@ -372,3 +372,15 @@
   .compare-feedback p { font-size:9px; }
   .compare-next { width:100%; justify-self:stretch; }
 }
+
+
+/* Empty-gallery state — honest source link, no stock-image substitution */
+.listing-photo-wrap.no-photo { background:radial-gradient(ellipse at 50% 35%,rgba(192,238,72,.09),transparent 54%),linear-gradient(145deg,#252b20,#11140f 78%); }
+.listing-photo-wrap.no-photo .photo-gradient { display:none; }
+.listing-no-photo { position:absolute; inset:0; z-index:2; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:32px; text-align:center; background:
+  radial-gradient(ellipse at 50% 35%,rgba(192,238,72,.075),transparent 55%),
+  repeating-linear-gradient(135deg,rgba(255,255,255,.012) 0 1px,transparent 1px 15px); }
+.listing-no-photo>span { width:68px; height:68px; display:grid; place-items:center; margin-bottom:18px; border:1px solid rgba(192,238,72,.22); border-radius:18px; background:rgba(192,238,72,.06); color:var(--lime); font-size:32px; }
+.listing-no-photo>b { color:#e7ecdc; font:600 22px var(--display); letter-spacing:-.04em; }
+.listing-no-photo>small { max-width:370px; margin-top:10px; color:#899282; font-size:12px; line-height:1.75; }
+.listing-no-photo:after { content:'GUESS THE PRICE · PROPERTY SOURCE'; position:absolute; bottom:22px; color:rgba(255,255,255,.22); font:9px var(--mono); letter-spacing:.14em; }
