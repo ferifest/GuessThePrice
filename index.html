@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11130f">
+  <meta name="description" content="Guess The Price — угадай стоимость квартир и домов по всей России. Играй сам или вместе с чатом Twitch.">
+  <title>Guess The Price — угадай стоимость недвижимости</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="Guess The Price — главная">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span class="brand-name">GUESS<span>THE</span>PRICE</span>
+    </a>
+    <div class="topbar-center"><span class="live-dot"></span><span>Недвижимость России</span><i></i><span id="catalogCount">Загрузка каталога…</span></div>
+    <div class="topbar-actions">
+      <button class="icon-button" id="importOpen" title="Импорт каталога" aria-label="Импорт каталога">↥</button>
+      <button class="profile-button" id="profileButton"><span class="profile-avatar">F</span><span id="profileName">Игрок</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="view active" id="homeView">
+      <div class="hero-shell">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> ИГРА ПРО РЕАЛЬНУЮ НЕДВИЖИМОСТЬ</div>
+          <h1>Сколько<br>это <em>стоит?</em></h1>
+          <p class="hero-description">Квартиры, дома и неожиданные находки со всей России. Смотри фотографии, изучай параметры и проверь, насколько хорошо ты чувствуешь рынок.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="playButton"><span>Начать игру</span><b>↗</b></button>
+            <div class="hero-note"><span class="note-icon">✳</span><span>5 раундов · до 5 000 очков</span></div>
+          </div>
+          <div class="hero-stats">
+            <div><strong id="statListings">—</strong><span>объявлений в каталоге</span></div>
+            <div><strong>89</strong><span>регионов России</span></div>
+            <div><strong id="bestScore">0</strong><span>твой лучший результат</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-photo photo-back"></div>
+          <div class="hero-photo photo-front"><div class="photo-caption"><span>ОБЪЕКТ ДНЯ</span><b>01 / 05</b></div></div>
+          <div class="floating-tag tag-price"><span>СРЕДНЯЯ ОЦЕНКА</span><strong>?</strong><small>₽ / м²</small></div>
+          <div class="floating-tag tag-region"><span class="tag-pin">⌖</span><span>Россия<br><b>от Калининграда<br>до Владивостока</b></span></div>
+          <div class="hero-stamp">GTP<br><span>2026</span></div>
+        </div>
+      </div>
+
+      <section class="setup-panel">
+        <div class="setup-heading"><div><span class="section-kicker">01 / НАСТРОЙ ИГРУ</span><h2>Выбери правила</h2></div><div class="setup-subtitle">Настрой подборку под себя</div></div>
+        <div class="setup-grid">
+          <div class="setup-group mode-group">
+            <span class="field-label">РЕЖИМ</span>
+            <div class="segmented" id="modeSelect">
+              <button class="selected" data-mode="guess"><span class="seg-icon">₽</span> Угадай цену</button>
+              <button data-mode="compare"><span class="seg-icon">↔</span> Дороже / дешевле</button>
+            </div>
+          </div>
+          <div class="setup-group">
+            <span class="field-label">ТИП ОБЪЕКТА</span>
+            <div class="segmented" id="kindSelect">
+              <button class="selected" data-kind="all">Все</button>
+              <button data-kind="apartment">Квартиры</button>
+              <button data-kind="house">Дома</button>
+            </div>
+          </div>
+          <div class="setup-group region-group">
+            <span class="field-label">ГЕОГРАФИЯ</span>
+            <div class="segmented" id="regionSelect">
+              <button class="selected" data-region="all">Все регионы</button>
+              <button data-region="moscow">Москва</button>
+              <button data-region="without">Без Москвы</button>
+            </div>
+          </div>
+        </div>
+        <div class="setup-footer">
+          <label class="toggle-row"><input type="checkbox" id="twitchMode"><span class="toggle"></span><span><b>Игра с Twitch-чатом</b><small>Зрители отправляют ответы в чат стрима</small></span></label>
+          <div class="setup-footer-right"><span class="mini-status"><i></i> Можно играть сразу</span><button class="text-button" id="importOpenSecondary">+ Добавить объявления</button></div>
+        </div>
+      </section>
+
+      <section class="bottom-strip">
+        <div><span class="strip-number">A</span><span><b>Без повторов</b><small>В рамках одной игровой сессии</small></span></div>
+        <div><span class="strip-number">B</span><span><b>Честный результат</b><small>Чем ближе ответ к цене, тем больше очков</small></span></div>
+        <div><span class="strip-number">C</span><span><b>Карта и детали</b><small>Изучи район и характеристики объекта</small></span></div>
+        <p class="demo-note" id="demoNote">Тестовый каталог: примеры объектов для проверки игры. Импортируй реальные объявления в JSON.</p>
+      </section>
+    </section>
+
+    <section class="view game-view" id="gameView">
+      <div class="game-topline">
+        <button class="back-button" id="backHome">← <span>На главную</span></button>
+        <div class="round-progress"><span id="roundLabel">РАУНД 01 / 05</span><div class="progress-track"><i id="progressBar"></i></div></div>
+        <div class="score-pill"><span>ТВОИ ОЧКИ</span><b id="scoreValue">0000</b></div>
+      </div>
+      <div class="game-layout">
+        <div class="listing-column">
+          <div class="listing-photo-wrap">
+            <img id="listingPhoto" src="" alt="Фотография объекта недвижимости">
+            <div class="photo-index" id="photoIndex">01 / 03</div>
+            <button class="photo-arrow prev" id="photoPrev" aria-label="Предыдущее фото">‹</button>
+            <button class="photo-arrow next" id="photoNext" aria-label="Следующее фото">›</button>
+            <div class="photo-gradient"></div>
+            <div class="photo-label" id="photoLabel">ОБЪЯВЛЕНИЕ · ТЕСТОВЫЙ КАТАЛОГ</div>
+          </div>
+          <div class="thumb-row" id="thumbRow"></div>
+          <div class="listing-description">
+            <span class="section-kicker">ОБЪЕКТ НЕДВИЖИМОСТИ</span>
+            <h2 id="listingTitle">Загрузка объявления…</h2>
+            <p id="listingDescription"></p>
+          </div>
+          <div class="map-link-card" id="mapOpen">
+            <span class="map-symbol">⌖</span><span><b>Посмотреть на карте</b><small id="mapCaption">Расположение объекта и район</small></span><span class="map-arrow">↗</span>
+          </div>
+        </div>
+        <aside class="answer-column">
+          <div class="property-heading"><div><span class="section-kicker" id="listingKind">КВАРТИРА</span><h2 id="propertyTitle">Студия, 23,1 м²</h2><p id="propertyLocation">Москва · Первомайская</p></div><span class="listing-badge" id="sourceBadge">DEMO</span></div>
+          <div class="property-facts" id="propertyFacts"></div>
+          <div class="answer-card" id="guessCard">
+            <div class="answer-card-top"><div><span class="section-kicker">ТВОЯ ОЦЕНКА</span><h3>Сколько просит продавец?</h3></div><span class="currency-bubble">₽</span></div>
+            <form id="guessForm">
+              <div class="price-input-wrap"><input id="guessInput" type="text" inputmode="decimal" autocomplete="off" placeholder="Например, 12,5 млн" aria-label="Твоя оценка стоимости"><span>₽</span></div>
+              <div class="quick-values"><button type="button" data-value="5000000">5 млн</button><button type="button" data-value="10000000">10 млн</button><button type="button" data-value="20000000">20 млн</button><button type="button" data-value="50000000">50 млн</button></div>
+              <button class="primary-button answer-submit" type="submit"><span>Проверить цену</span><b>↗</b></button>
+              <p class="input-hint">Можно вводить 12500000, 12,5 млн, 800к или 1.3 ляма</p>
+            </form>
+          </div>
+          <div class="answer-card compare-card hidden" id="compareCard">
+            <div class="section-kicker">СРАВНЕНИЕ ЦЕН</div><h3>Этот объект стоит…</h3>
+            <div class="compare-target" id="compareTarget"></div>
+            <div class="compare-buttons"><button id="lowerButton">↓ ДЕШЕВЛЕ</button><button id="higherButton">↑ ДОРОЖЕ</button></div>
+          </div>
+          <div class="reveal-card hidden" id="revealCard">
+            <div class="reveal-top"><span class="section-kicker">ОТВЕТ ОТКРЫТ</span><span class="result-mark" id="resultMark">✦</span></div>
+            <div class="reveal-status" id="revealStatus">БЛИЗКО!</div>
+            <strong class="real-price" id="realPrice">7 850 000 ₽</strong>
+            <div class="reveal-metrics"><span>Твой ответ <b id="yourAnswer">—</b></span><span>Отклонение <b id="errorPercent">—</b></span><span>Очки раунда <b class="lime-text" id="roundPoints">+0</b></span></div>
+            <button class="primary-button answer-submit" id="nextRound"><span>Следующий раунд</span><b>↗</b></button>
+          </div>
+          <div class="external-link-wrap"><a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer">Открыть источник объявления ↗</a></div>
+        </aside>
+      </div>
+      <div class="spectator-panel hidden" id="spectatorPanel">
+        <div class="spectator-head"><div><span class="section-kicker">LIVE · TWITCH</span><b>Ответы зрителей</b></div><span class="chat-connection" id="chatConnection">Не подключён</span></div>
+        <div class="spectator-body"><div class="spectator-count"><b id="spectatorCount">0</b><span>участников</span></div><div class="spectator-names" id="spectatorNames">Ожидаем ответы в чате…</div><div class="timer-block"><span>ДО КОНЦА</span><b id="timerValue">60</b></div></div>
+        <div class="spectator-results hidden" id="spectatorResults"></div>
+      </div>
+    </section>
+
+    <section class="view finish-view" id="finishView">
+      <div class="finish-content">
+        <span class="section-kicker">СЕССИЯ ЗАВЕРШЕНА</span>
+        <div class="finish-spark">✳</div>
+        <h1>Неплохо<br><em>сыграно.</em></h1>
+        <p>Пять объектов, пять попыток угадать рынок. Вот как прошёл твой раунд.</p>
+        <div class="finish-score"><span>ИТОГО</span><strong id="finalScore">0</strong><small>из 5 000 очков</small></div>
+        <div class="finish-stats"><div><b id="finalAccuracy">0%</b><span>средняя точность</span></div><div><b id="finalBest">0</b><span>лучший раунд</span></div><div><b id="finalRounds">5 / 5</b><span>завершено раундов</span></div></div>
+        <button class="primary-button" id="playAgain"><span>Сыграть ещё раз</span><b>↗</b></button>
+        <button class="text-button finish-home" id="finishHome">Вернуться на главную</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>GUESS THE PRICE <b>©</b> 2026</span><span>Сделано для любителей недвижимости <i>✳</i></span><span id="footerCatalog">КАТАЛОГ · —</span></footer>
+
+  <div class="modal-backdrop" id="mapModal">
+    <div class="modal map-modal"><div class="modal-header"><div><span class="section-kicker">ГЕОЛОКАЦИЯ</span><h2>Где находится объект?</h2></div><button class="modal-close" data-close="mapModal">×</button></div><div id="map"></div><p class="map-disclaimer">Точка показывает ориентировочное расположение района, а не точный адрес собственника.</p></div>
+  </div>
+
+  <div class="modal-backdrop" id="importModal">
+    <div class="modal import-modal"><div class="modal-header"><div><span class="section-kicker">УПРАВЛЕНИЕ КАТАЛОГОМ</span><h2>Добавить объявления</h2></div><button class="modal-close" data-close="importModal">×</button></div>
+      <p class="modal-copy">Загрузи JSON-файл с объявлениями. Данные останутся в этом браузере. Для общего каталога проекта обнови файл data/listings.json в GitHub.</p>
+      <label class="upload-zone" for="catalogFile"><span class="upload-icon">↥</span><b>Выбрать JSON-файл</b><small>Перетащи файл сюда или нажми, чтобы выбрать</small><input type="file" id="catalogFile" accept=".json,application/json"></label>
+      <div class="import-actions"><button class="secondary-button" id="downloadTemplate">Скачать шаблон JSON</button><button class="text-button" id="resetCatalog">Сбросить демо-каталог</button></div>
+      <div class="import-message" id="importMessage"></div>
+      <div class="import-schema"><b>Минимальные поля</b><code>title, city, region, price, area, kind, images</code><small>Дополнительно: rooms, floor, buildingFloors, year, material, lat, lon, description, source, sourceUrl.</small></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="profileModal">
+    <div class="modal profile-modal"><div class="modal-header"><div><span class="section-kicker">ИГРОК</span><h2>Твой профиль</h2></div><button class="modal-close" data-close="profileModal">×</button></div>
+      <label class="form-label">ИМЯ ИГРОКА<input id="playerNameInput" maxlength="24" placeholder="Например, Ferifest"></label>
+      <label class="form-label">TWITCH-КАНАЛ<input id="twitchChannel" maxlength="25" placeholder="ferifest" value="ferifest"></label>
+      <label class="form-label">TWITCH USER ACCESS TOKEN<input id="twitchToken" type="password" autocomplete="off" placeholder="oauth:… (разрешение chat:read)"></label>
+      <p class="token-note">Токен используется только в памяти текущей вкладки и не сохраняется. Для чтения Twitch-чата нужен User Access Token с разрешением chat:read.</p>
+      <div class="timer-choices"><span class="field-label">ВРЕМЯ НА ОТВЕТ</span><div class="segmented" id="timerSelect"><button data-seconds="30">30 сек</button><button class="selected" data-seconds="60">60 сек</button><button data-seconds="90">90 сек</button><button data-seconds="0">Без таймера</button></div></div>
+      <div class="profile-actions"><button class="secondary-button" id="connectChat">Подключить Twitch</button><button class="primary-button small-primary" id="saveProfile">Сохранить</button></div>
+      <div class="import-message" id="chatMessage"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="./app.js"></script>
+</body>
+</html>
